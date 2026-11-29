@@ -5814,5 +5814,24 @@
     "price_move": 22.0,
     "divergence_score": 13.21,
     "signal_strength": 1.5
+  },
+  {
+    "market_id": "2StpE6hA9E",
+    "question": "Will the prime factors of RSA-2048 be known before July 2027?",
+    "direction": "BUY YES",
+    "entry_prob": 37.1,
+    "entry_time": "2026-11-29 01:47 UTC",
+    "url": "https://manifold.markets/FreshFrier/will-the-prime-factors-of-rsa2048-b-gdRAcldE6L",
+    "stake": 61.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "NO",
+    "crowd_pct": 70.0,
+    "price_move": 10.4,
+    "divergence_score": 7.29,
+    "signal_strength": 1.46
   }
 ]

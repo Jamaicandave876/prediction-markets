@@ -3329,7 +3329,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 6.5
   },
   {
     "market_id": "EzzSlU5hdn",
@@ -3344,7 +3345,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 1.7999999999999972
   },
   {
     "market_id": "IhNq9CZzpA",
@@ -3355,10 +3357,10 @@
     "drift_score": -45.75,
     "url": "https://manifold.markets/barak/maximum-percentage-ro-khanna-wins-i",
     "stake": 46.6,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 15.3,
+    "exit_time": "2026-11-29 01:47 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 0.0
   }
 ]
