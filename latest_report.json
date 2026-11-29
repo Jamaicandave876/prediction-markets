@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-28 19:27 UTC",
+  "timestamp": "2026-11-29 01:47 UTC",
   "regime": "adverse",
-  "pnl_7d": -6.1,
-  "total_open": 7,
-  "total_closed": 428,
+  "pnl_7d": -4.3,
+  "total_open": 6,
+  "total_closed": 429,
   "total_pnl": 1233.5,
   "bots": [
     {
@@ -79,18 +79,6 @@
       "consecutive_losses": 0
     },
     {
-      "name": "momentum",
-      "display": "Momentum",
-      "grade": "D",
-      "score": 44.3,
-      "win_rate": 40.0,
-      "total_pnl": 542.3,
-      "open": 6,
-      "closed": 210,
-      "paused": false,
-      "consecutive_losses": 1
-    },
-    {
       "name": "whale",
       "display": "Whale Tracker",
       "grade": "D",
@@ -101,6 +89,18 @@
       "closed": 13,
       "paused": false,
       "consecutive_losses": 0
+    },
+    {
+      "name": "momentum",
+      "display": "Momentum",
+      "grade": "F",
+      "score": 34.3,
+      "win_rate": 30.0,
+      "total_pnl": 542.3,
+      "open": 5,
+      "closed": 211,
+      "paused": false,
+      "consecutive_losses": 2
     },
     {
       "name": "fresh_sniper",
@@ -176,5 +176,12 @@
     }
   ],
   "warnings": [],
-  "adjustments": []
+  "adjustments": [
+    {
+      "param": "MIN_DRIFT_SCORE",
+      "old": 4.0,
+      "new": 4.3,
+      "reason": "Momentum WR 30% < 40% \u2014 tightening"
+    }
+  ]
 }

@@ -3315,5 +3315,50 @@
     "exit_time": null,
     "exit_reason": null,
     "pnl_pp": null
+  },
+  {
+    "market_id": "6SZSCA8O58",
+    "question": "Will Sholto Douglas leave Anthropic by mid 2027",
+    "direction": "BUY NO",
+    "entry_prob": 31.4,
+    "entry_time": "2026-11-28 19:25 UTC",
+    "drift_score": -37.1,
+    "url": "https://manifold.markets/Ernie/will-sholto-douglas-leave-anthropic",
+    "stake": 46.6,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
+  },
+  {
+    "market_id": "EzzSlU5hdn",
+    "question": "Collatz Conjecture resolved by mid 2027",
+    "direction": "BUY NO",
+    "entry_prob": 38.9,
+    "entry_time": "2026-11-28 19:25 UTC",
+    "drift_score": -22.05,
+    "url": "https://manifold.markets/Ernie/collatz-conjecture-resolved-by-mid",
+    "stake": 46.6,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
+  },
+  {
+    "market_id": "IhNq9CZzpA",
+    "question": "Maximum percentage Ro Khanna wins in any 2028 Presidential primary",
+    "direction": "BUY NO",
+    "entry_prob": 15.3,
+    "entry_time": "2026-11-28 19:25 UTC",
+    "drift_score": -45.75,
+    "url": "https://manifold.markets/barak/maximum-percentage-ro-khanna-wins-i",
+    "stake": 46.6,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
   }
 ]
