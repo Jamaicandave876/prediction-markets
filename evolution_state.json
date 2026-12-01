@@ -159,10 +159,10 @@
     },
     "smart_money": {
       "mid_prob_entry": 215,
-      "no_direction": 249,
-      "strong_signal": 415,
-      "fast_trade": 305,
-      "low_prob_entry": 143,
+      "no_direction": 250,
+      "strong_signal": 416,
+      "fast_trade": 306,
+      "low_prob_entry": 144,
       "yes_direction": 210,
       "high_prob_entry": 101,
       "slow_trade": 3
@@ -1193,23 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "momentum",
-      "market_id": "dAdNRppdnn",
-      "outcome": "strong_win",
-      "pnl_pp": 25.6,
-      "exit_reason": "resolved_win",
-      "duration_hours": 37.0,
-      "traits": [
-        "high_prob_entry",
-        "yes_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 74.4,
-      "direction": "BUY YES",
-      "timestamp": "2026-11-04 10:15 UTC",
-      "lesson": "Momentum: Strong signal \u2192 strong win. Keep trusting high-confidence entries."
-    },
     {
       "bot": "smart_money",
       "market_id": "8CudNU0u5P",
@@ -2946,6 +2929,24 @@
       "direction": "BUY NO",
       "timestamp": "2026-11-30 12:47 UTC",
       "lesson": "Smart $: small win via target_hit. PnL: +4.6pp in 10h."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "6tAdSE5sRt",
+      "outcome": "small_win",
+      "pnl_pp": 0.1,
+      "exit_reason": "target_hit",
+      "duration_hours": 16.6,
+      "traits": [
+        "low_prob_entry",
+        "fast_trade",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 12.9,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-01 05:21 UTC",
+      "lesson": "Smart $: small win via target_hit. PnL: +0.1pp in 17h."
     }
   ],
   "regime": "cautious",
@@ -3091,6 +3092,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-11-30 12:47 UTC",
-  "generation": 1387
+  "last_evolution": "2026-12-01 05:22 UTC",
+  "generation": 1388
 }

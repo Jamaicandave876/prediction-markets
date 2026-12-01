@@ -1608,5 +1608,23 @@
     "breakout_move": 5.7,
     "breakout_strength": 3.2,
     "signal_strength": 1.0741354586270988
+  },
+  {
+    "market_id": "U8NqyNUunA",
+    "question": "\"Dune: Part Three\" opening weekend >$100 million?",
+    "direction": "BUY YES",
+    "entry_prob": 58.4,
+    "entry_time": "2026-11-30 12:47 UTC",
+    "url": "https://manifold.markets/Ziddletwix/dune-part-three-opening-weekend-100",
+    "stake": 63.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "baseline_range": 4.4,
+    "breakout_move": 10.7,
+    "breakout_strength": 2.4,
+    "signal_strength": 0.8127431668414463
   }
 ]
