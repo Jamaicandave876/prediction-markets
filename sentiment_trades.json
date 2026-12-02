@@ -5851,6 +5851,26 @@
     "crowd_pct": 60.0,
     "price_move": 11.4,
     "divergence_score": 6.85,
+    "signal_strength": 1.37,
+    "peak_pnl": 8.899999999999999
+  },
+  {
+    "market_id": "Pzphnp26S5",
+    "question": "Will a cyberattack cripple the US financial system and lead to the rollout or activation of a US CBDC before 2030?",
+    "direction": "BUY YES",
+    "entry_prob": 16.4,
+    "entry_time": "2026-12-02 00:52 UTC",
+    "url": "https://manifold.markets/SouthbayStrangla/will-a-cyberattack-cripple-the-us-f",
+    "stake": 39.4,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "NO",
+    "crowd_pct": 60.0,
+    "price_move": 11.4,
+    "divergence_score": 6.83,
     "signal_strength": 1.37
   }
 ]
