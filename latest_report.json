@@ -1,32 +1,32 @@
 {
-  "timestamp": "2026-12-02 00:53 UTC",
+  "timestamp": "2026-12-03 01:25 UTC",
   "regime": "adverse",
-  "pnl_7d": -17.0,
-  "total_open": 7,
-  "total_closed": 429,
-  "total_pnl": 1233.5,
+  "pnl_7d": 68.7,
+  "total_open": 4,
+  "total_closed": 432,
+  "total_pnl": 1302.5,
   "bots": [
     {
       "name": "breakout",
       "display": "Breakout",
       "grade": "B",
-      "score": 69.9,
-      "win_rate": 60.0,
-      "total_pnl": 314.4,
-      "open": 1,
-      "closed": 86,
+      "score": 78.3,
+      "win_rate": 70.0,
+      "total_pnl": 323.3,
+      "open": 0,
+      "closed": 87,
       "paused": false,
-      "consecutive_losses": 1
+      "consecutive_losses": 0
     },
     {
       "name": "fade",
       "display": "Fade",
-      "grade": "C",
-      "score": 53.8,
-      "win_rate": 50.0,
-      "total_pnl": 538.5,
-      "open": 1,
-      "closed": 56,
+      "grade": "B",
+      "score": 67.6,
+      "win_rate": 60.0,
+      "total_pnl": 568.4,
+      "open": 0,
+      "closed": 57,
       "paused": false,
       "consecutive_losses": 0
     },
@@ -79,6 +79,18 @@
       "consecutive_losses": 0
     },
     {
+      "name": "momentum",
+      "display": "Momentum",
+      "grade": "D",
+      "score": 48.8,
+      "win_rate": 40.0,
+      "total_pnl": 572.5,
+      "open": 4,
+      "closed": 212,
+      "paused": false,
+      "consecutive_losses": 0
+    },
+    {
       "name": "whale",
       "display": "Whale Tracker",
       "grade": "D",
@@ -89,18 +101,6 @@
       "closed": 13,
       "paused": false,
       "consecutive_losses": 0
-    },
-    {
-      "name": "momentum",
-      "display": "Momentum",
-      "grade": "F",
-      "score": 34.3,
-      "win_rate": 30.0,
-      "total_pnl": 542.3,
-      "open": 5,
-      "closed": 211,
-      "paused": false,
-      "consecutive_losses": 2
     },
     {
       "name": "fresh_sniper",
@@ -176,12 +176,5 @@
     }
   ],
   "warnings": [],
-  "adjustments": [
-    {
-      "param": "MIN_DRIFT_SCORE",
-      "old": 4.7,
-      "new": 5.0,
-      "reason": "Momentum WR 30% < 40% \u2014 tightening"
-    }
-  ]
+  "adjustments": []
 }

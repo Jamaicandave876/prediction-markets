@@ -18,22 +18,22 @@
   "pause_start": {},
   "bot_scores": {
     "momentum": {
-      "score": 34.3,
-      "win_rate": 30.0,
-      "avg_pnl": -1.9,
-      "total_pnl": 542.3,
-      "closed": 211,
-      "open": 5,
-      "grade": "F"
+      "score": 48.8,
+      "win_rate": 40.0,
+      "avg_pnl": 2.4,
+      "total_pnl": 572.5,
+      "closed": 212,
+      "open": 4,
+      "grade": "D"
     },
     "fade": {
-      "score": 53.8,
-      "win_rate": 50.0,
-      "avg_pnl": 1.9,
-      "total_pnl": 538.5,
-      "closed": 56,
-      "open": 1,
-      "grade": "C"
+      "score": 67.6,
+      "win_rate": 60.0,
+      "avg_pnl": 5.8,
+      "total_pnl": 568.4,
+      "closed": 57,
+      "open": 0,
+      "grade": "B"
     },
     "mean_reversion": {
       "score": 20.0,
@@ -99,12 +99,12 @@
       "grade": "F"
     },
     "breakout": {
-      "score": 69.9,
-      "win_rate": 60.0,
-      "avg_pnl": 7.0,
-      "total_pnl": 314.4,
-      "closed": 86,
-      "open": 1,
+      "score": 78.3,
+      "win_rate": 70.0,
+      "avg_pnl": 8.2,
+      "total_pnl": 323.3,
+      "closed": 87,
+      "open": 0,
       "grade": "B"
     },
     "weather_temperature": {
@@ -145,7 +145,7 @@
     }
   },
   "consecutive_losses": {
-    "momentum": 2,
+    "momentum": 0,
     "fade": 0,
     "mean_reversion": 5,
     "volume_surge": 2,
@@ -154,12 +154,12 @@
     "close_gravity": 1,
     "fresh_sniper": 1,
     "stability": 2,
-    "breakout": 1,
+    "breakout": 0,
     "weather_temperature": 0,
     "weather_precipitation": 0,
     "weather_storm": 0,
     "weather_divergence": 0
   },
   "regime": "adverse",
-  "last_report": "2026-12-02 00:53 UTC"
+  "last_report": "2026-12-03 01:25 UTC"
 }

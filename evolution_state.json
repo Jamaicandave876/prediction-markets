@@ -158,9 +158,9 @@
       "weak_signal": 2
     },
     "smart_money": {
-      "mid_prob_entry": 215,
-      "no_direction": 250,
-      "strong_signal": 416,
+      "mid_prob_entry": 216,
+      "no_direction": 251,
+      "strong_signal": 417,
       "fast_trade": 306,
       "low_prob_entry": 144,
       "yes_direction": 210,
@@ -178,19 +178,19 @@
       "weak_signal": 6
     },
     "momentum": {
-      "mid_prob_entry": 63,
+      "mid_prob_entry": 64,
       "yes_direction": 54,
-      "strong_signal": 139,
+      "strong_signal": 140,
       "high_prob_entry": 29,
       "fast_trade": 48,
-      "no_direction": 85,
+      "no_direction": 86,
       "low_prob_entry": 47,
-      "slow_trade": 57
+      "slow_trade": 58
     },
     "breakout": {
-      "mid_prob_entry": 43,
+      "mid_prob_entry": 44,
       "fast_trade": 42,
-      "yes_direction": 46,
+      "yes_direction": 47,
       "strong_signal": 42,
       "weak_signal": 9,
       "low_prob_entry": 19,
@@ -201,10 +201,10 @@
     "fade": {
       "mid_prob_entry": 20,
       "no_direction": 16,
-      "strong_signal": 48,
+      "strong_signal": 49,
       "slow_trade": 5,
-      "yes_direction": 32,
-      "low_prob_entry": 20,
+      "yes_direction": 33,
+      "low_prob_entry": 21,
       "high_prob_entry": 8,
       "fast_trade": 26
     },
@@ -1193,77 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "smart_money",
-      "market_id": "Ql5cpR0REA",
-      "outcome": "small_win",
-      "pnl_pp": 0.5,
-      "exit_reason": "target_hit",
-      "duration_hours": 6.0,
-      "traits": [
-        "low_prob_entry",
-        "fast_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 14.3,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-05 01:13 UTC",
-      "lesson": "Smart $: small win via target_hit. PnL: +0.5pp in 6h."
-    },
-    {
-      "bot": "smart_money",
-      "market_id": "55INpsQCyU",
-      "outcome": "small_loss",
-      "pnl_pp": 0.0,
-      "exit_reason": "stale",
-      "duration_hours": 53.3,
-      "traits": [
-        "mid_prob_entry",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 32.0,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-05 10:10 UTC",
-      "lesson": "Smart $: small loss via stale. PnL: +0.0pp in 53h."
-    },
-    {
-      "bot": "breakout",
-      "market_id": "QZuyuQsp2S",
-      "outcome": "small_loss",
-      "pnl_pp": -0.1,
-      "exit_reason": "stale",
-      "duration_hours": 222.8,
-      "traits": [
-        "high_prob_entry",
-        "slow_trade",
-        "yes_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 75.5,
-      "direction": "BUY YES",
-      "timestamp": "2026-11-06 10:13 UTC",
-      "lesson": "Breakout: small loss via stale. PnL: -0.1pp in 223h."
-    },
-    {
-      "bot": "smart_money",
-      "market_id": "hLEqz2uIcO",
-      "outcome": "big_loss",
-      "pnl_pp": -18.2,
-      "exit_reason": "stopped_out",
-      "duration_hours": 23.4,
-      "traits": [
-        "mid_prob_entry",
-        "fast_trade",
-        "yes_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 54.0,
-      "direction": "BUY YES",
-      "timestamp": "2026-11-06 18:44 UTC",
-      "lesson": "Smart $: big loss via stopped_out. PnL: -18.2pp in 23h."
-    },
     {
       "bot": "smart_money",
       "market_id": "PUN2u6AZg9",
@@ -2947,6 +2876,74 @@
       "direction": "BUY YES",
       "timestamp": "2026-12-02 00:52 UTC",
       "lesson": "Smart $: big loss via target_hit. PnL: -3.1pp in 20h."
+    },
+    {
+      "bot": "momentum",
+      "market_id": "N5zQztqPgc",
+      "outcome": "strong_win",
+      "pnl_pp": 30.2,
+      "exit_reason": "target_hit",
+      "duration_hours": 229.8,
+      "traits": [
+        "mid_prob_entry",
+        "slow_trade",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 38.8,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-03 01:24 UTC",
+      "lesson": "Momentum: Strong signal \u2192 strong win. Keep trusting high-confidence entries."
+    },
+    {
+      "bot": "fade",
+      "market_id": "unpOghgZ6d",
+      "outcome": "strong_win",
+      "pnl_pp": 29.9,
+      "exit_reason": "normalized",
+      "duration_hours": 148.6,
+      "traits": [
+        "low_prob_entry",
+        "yes_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 10.9,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-03 01:24 UTC",
+      "lesson": "Fade: Strong signal \u2192 strong win. Keep trusting high-confidence entries."
+    },
+    {
+      "bot": "breakout",
+      "market_id": "U8NqyNUunA",
+      "outcome": "strong_win",
+      "pnl_pp": 8.9,
+      "exit_reason": "stale",
+      "duration_hours": 60.6,
+      "traits": [
+        "mid_prob_entry",
+        "yes_direction"
+      ],
+      "entry_prob": 58.4,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-03 01:25 UTC",
+      "lesson": "Breakout: strong win via stale. PnL: +8.9pp in 61h."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "N9nAyE6huQ",
+      "outcome": "strong_win",
+      "pnl_pp": 10.6,
+      "exit_reason": "target_hit",
+      "duration_hours": 24.6,
+      "traits": [
+        "mid_prob_entry",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 30.2,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-03 01:25 UTC",
+      "lesson": "Smart $: Strong signal \u2192 strong win. Keep trusting high-confidence entries."
     }
   ],
   "regime": "cautious",
@@ -3067,8 +3064,8 @@
     }
   ],
   "bot_confidence": {
-    "momentum": 0.41,
-    "fade": 0.61,
+    "momentum": 0.53,
+    "fade": 0.65,
     "mean_reversion": 0.1,
     "volume_surge": 0.2,
     "whale": 0.23,
@@ -3076,10 +3073,10 @@
     "close_gravity": 0.2,
     "fresh_sniper": 0.2,
     "stability": 0.1,
-    "breakout": 0.65,
+    "breakout": 0.71,
     "calibration": 0.1,
     "reversal": 0.2,
-    "smart_money": 0.6,
+    "smart_money": 0.73,
     "time_decay": 0.23,
     "sentiment": 0.2,
     "accumulation": 0.1,
@@ -3092,6 +3089,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-02 00:53 UTC",
-  "generation": 1389
+  "last_evolution": "2026-12-03 01:25 UTC",
+  "generation": 1390
 }

@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-02 00:53 UTC",
+  "last_run": "2026-12-03 01:25 UTC",
   "conflicts": [],
   "overlaps": {},
   "direction_exposure": {
-    "yes_count": 3,
-    "no_count": 4,
-    "total": 7,
-    "yes_stake": 164.3,
-    "no_stake": 207.2,
-    "total_stake": 371.5,
-    "yes_pct": 44.2,
-    "balance": "balanced"
+    "yes_count": 1,
+    "no_count": 3,
+    "total": 4,
+    "yes_stake": 50.7,
+    "no_stake": 156.5,
+    "total_stake": 207.2,
+    "yes_pct": 24.5,
+    "balance": "NO-heavy"
   },
   "capital_weights": {
     "momentum": 0.6,

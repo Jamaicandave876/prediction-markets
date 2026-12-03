@@ -3248,12 +3248,12 @@
     "drift_score": -18.48,
     "url": "https://manifold.markets/PhilipDowdell/will-anthropic-release-its-perplexi",
     "stake": 50.7,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
-    "peak_pnl": 5.099999999999994
+    "status": "closed",
+    "exit_prob": 8.6,
+    "exit_time": "2026-12-03 01:24 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 30.2,
+    "peak_pnl": 30.199999999999996
   },
   {
     "market_id": "U9y8tOUsLh",
@@ -3346,7 +3346,7 @@
     "exit_time": null,
     "exit_reason": null,
     "pnl_pp": null,
-    "peak_pnl": 2.299999999999997
+    "peak_pnl": 7.199999999999999
   },
   {
     "market_id": "IhNq9CZzpA",
