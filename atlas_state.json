@@ -104,7 +104,7 @@
       "avg_pnl": 8.2,
       "total_pnl": 323.3,
       "closed": 87,
-      "open": 0,
+      "open": 1,
       "grade": "B"
     },
     "weather_temperature": {
