@@ -3346,7 +3346,7 @@
     "exit_time": null,
     "exit_reason": null,
     "pnl_pp": null,
-    "peak_pnl": 7.199999999999999
+    "peak_pnl": 12.899999999999999
   },
   {
     "market_id": "IhNq9CZzpA",
@@ -3362,5 +3362,20 @@
     "exit_time": "2026-11-29 01:47 UTC",
     "exit_reason": "target_hit",
     "pnl_pp": 0.0
+  },
+  {
+    "market_id": "9lOnq0ANlR",
+    "question": "Bitcoin above $55k before the end of 2026?",
+    "direction": "BUY NO",
+    "entry_prob": 65.0,
+    "entry_time": "2026-12-04 03:47 UTC",
+    "drift_score": -21.47,
+    "url": "https://manifold.markets/Jack1/bitcoin-above-55k-before-the-end-of",
+    "stake": 54.1,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
   }
 ]

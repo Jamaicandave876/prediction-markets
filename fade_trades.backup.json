@@ -1019,10 +1019,10 @@
     "entry_time": "2026-11-26 20:47 UTC",
     "url": "https://manifold.markets/pensiveplatypus/will-jensen-huang-receive-a-preside",
     "stake": 49.9,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 40.8,
+    "exit_time": "2026-12-03 01:24 UTC",
+    "exit_reason": "normalized",
+    "pnl_pp": 29.9
   }
 ]
