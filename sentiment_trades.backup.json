@@ -5881,6 +5881,25 @@
     "entry_time": "2026-12-04 22:16 UTC",
     "url": "https://manifold.markets/morallawwithin/will-there-be-a-nongalactic-polynom",
     "stake": 79.2,
+    "status": "closed",
+    "exit_prob": 29.8,
+    "exit_time": "2026-12-05 05:35 UTC",
+    "exit_reason": "stopped_out",
+    "pnl_pp": -13.2,
+    "crowd_dir": "NO",
+    "crowd_pct": 60.0,
+    "price_move": 12.2,
+    "divergence_score": 7.34,
+    "signal_strength": 1.47
+  },
+  {
+    "market_id": "P0d9p58gg9",
+    "question": "Jensen Huang announced departure as Nvidia CEO before 1 April 2027?",
+    "direction": "BUY YES",
+    "entry_prob": 33.3,
+    "entry_time": "2026-12-05 05:35 UTC",
+    "url": "https://manifold.markets/Jack1/jensen-huang-announced-departure-as",
+    "stake": 37.0,
     "status": "open",
     "exit_prob": null,
     "exit_time": null,
@@ -5888,8 +5907,8 @@
     "pnl_pp": null,
     "crowd_dir": "NO",
     "crowd_pct": 60.0,
-    "price_move": 12.2,
-    "divergence_score": 7.34,
-    "signal_strength": 1.47
+    "price_move": 7.3,
+    "divergence_score": 4.38,
+    "signal_strength": 0.88
   }
 ]

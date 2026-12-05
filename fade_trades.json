@@ -1024,5 +1024,23 @@
     "exit_time": "2026-12-03 01:24 UTC",
     "exit_reason": "normalized",
     "pnl_pp": 29.9
+  },
+  {
+    "market_id": "ySPQ90AOs0",
+    "question": "Will Anthropic (ANT) close above $130.00 on Friday, December 11, 2026?",
+    "direction": "BUY NO",
+    "entry_prob": 42.3,
+    "pre_spike_prob": 27.6,
+    "spike_size": 14.7,
+    "spike_ratio": 12.2,
+    "spike_dir": 1,
+    "entry_time": "2026-12-05 15:00 UTC",
+    "url": "https://manifold.markets/theman/will-anthropic-ant-close-above-1300",
+    "stake": 57.0,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
   }
 ]

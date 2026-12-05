@@ -3378,5 +3378,35 @@
     "exit_reason": "target_hit",
     "pnl_pp": 44.6,
     "peak_pnl": 44.6
+  },
+  {
+    "market_id": "pnQz29cZSp",
+    "question": "Will @philinesgrosserbruder's net worth drop below 500\u1e40 before EOY?",
+    "direction": "BUY NO",
+    "entry_prob": 16.7,
+    "entry_time": "2026-12-05 14:59 UTC",
+    "drift_score": -52.29,
+    "url": "https://manifold.markets/redcat/will-philinesgrosserbruders-net-wor",
+    "stake": 68.9,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
+  },
+  {
+    "market_id": "QhcIO8CgnA",
+    "question": "Claude 6 released in 2026?",
+    "direction": "BUY NO",
+    "entry_prob": 20.1,
+    "entry_time": "2026-12-05 14:59 UTC",
+    "drift_score": -4.22,
+    "url": "https://manifold.markets/Bayesian/claude-6-released-in-2026",
+    "stake": 68.9,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
   }
 ]

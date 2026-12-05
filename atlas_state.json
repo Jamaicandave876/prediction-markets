@@ -23,7 +23,7 @@
       "avg_pnl": 7.0,
       "total_pnl": 617.1,
       "closed": 213,
-      "open": 4,
+      "open": 6,
       "grade": "C"
     },
     "fade": {
@@ -32,7 +32,7 @@
       "avg_pnl": 5.8,
       "total_pnl": 568.4,
       "closed": 57,
-      "open": 0,
+      "open": 1,
       "grade": "B"
     },
     "mean_reversion": {
@@ -104,7 +104,7 @@
       "avg_pnl": 8.2,
       "total_pnl": 323.3,
       "closed": 87,
-      "open": 1,
+      "open": 2,
       "grade": "B"
     },
     "weather_temperature": {
