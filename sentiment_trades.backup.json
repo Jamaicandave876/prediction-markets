@@ -5909,6 +5909,7 @@
     "crowd_pct": 60.0,
     "price_move": 7.3,
     "divergence_score": 4.38,
-    "signal_strength": 0.88
+    "signal_strength": 0.88,
+    "peak_pnl": 3.4000000000000057
   }
 ]
