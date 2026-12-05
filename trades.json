@@ -3330,7 +3330,7 @@
     "exit_time": null,
     "exit_reason": null,
     "pnl_pp": null,
-    "peak_pnl": 6.5
+    "peak_pnl": 7.5
   },
   {
     "market_id": "EzzSlU5hdn",
@@ -3372,11 +3372,11 @@
     "drift_score": -21.47,
     "url": "https://manifold.markets/Jack1/bitcoin-above-55k-before-the-end-of",
     "stake": 54.1,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
-    "peak_pnl": 15.0
+    "status": "closed",
+    "exit_prob": 20.4,
+    "exit_time": "2026-12-05 05:34 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 44.6,
+    "peak_pnl": 44.6
   }
 ]

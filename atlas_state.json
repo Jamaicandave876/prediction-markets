@@ -18,13 +18,13 @@
   "pause_start": {},
   "bot_scores": {
     "momentum": {
-      "score": 48.8,
-      "win_rate": 40.0,
-      "avg_pnl": 2.4,
-      "total_pnl": 572.5,
-      "closed": 212,
-      "open": 5,
-      "grade": "D"
+      "score": 64.1,
+      "win_rate": 50.0,
+      "avg_pnl": 7.0,
+      "total_pnl": 617.1,
+      "closed": 213,
+      "open": 4,
+      "grade": "C"
     },
     "fade": {
       "score": 67.6,
@@ -161,5 +161,5 @@
     "weather_divergence": 0
   },
   "regime": "adverse",
-  "last_report": "2026-12-04 03:48 UTC"
+  "last_report": "2026-12-05 05:35 UTC"
 }

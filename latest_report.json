@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-04 22:16 UTC",
+  "timestamp": "2026-12-05 05:35 UTC",
   "regime": "adverse",
-  "pnl_7d": 68.7,
-  "total_open": 6,
-  "total_closed": 432,
-  "total_pnl": 1302.5,
+  "pnl_7d": 113.3,
+  "total_open": 5,
+  "total_closed": 433,
+  "total_pnl": 1347.1,
   "bots": [
     {
       "name": "breakout",
@@ -27,6 +27,18 @@
       "total_pnl": 568.4,
       "open": 0,
       "closed": 57,
+      "paused": false,
+      "consecutive_losses": 0
+    },
+    {
+      "name": "momentum",
+      "display": "Momentum",
+      "grade": "C",
+      "score": 64.1,
+      "win_rate": 50.0,
+      "total_pnl": 617.1,
+      "open": 4,
+      "closed": 213,
       "paused": false,
       "consecutive_losses": 0
     },
@@ -75,18 +87,6 @@
       "total_pnl": 0,
       "open": 0,
       "closed": 0,
-      "paused": false,
-      "consecutive_losses": 0
-    },
-    {
-      "name": "momentum",
-      "display": "Momentum",
-      "grade": "D",
-      "score": 48.8,
-      "win_rate": 40.0,
-      "total_pnl": 572.5,
-      "open": 5,
-      "closed": 212,
       "paused": false,
       "consecutive_losses": 0
     },
