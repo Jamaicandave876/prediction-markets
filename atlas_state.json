@@ -18,12 +18,12 @@
   "pause_start": {},
   "bot_scores": {
     "momentum": {
-      "score": 49.6,
+      "score": 49.4,
       "win_rate": 30.0,
-      "avg_pnl": 5.8,
-      "total_pnl": 617.1,
-      "closed": 216,
-      "open": 6,
+      "avg_pnl": 5.7,
+      "total_pnl": 616.4,
+      "closed": 217,
+      "open": 5,
       "grade": "D"
     },
     "fade": {
@@ -99,12 +99,12 @@
       "grade": "F"
     },
     "breakout": {
-      "score": 78.3,
+      "score": 78.2,
       "win_rate": 70.0,
-      "avg_pnl": 8.2,
-      "total_pnl": 323.3,
-      "closed": 87,
-      "open": 2,
+      "avg_pnl": 8.1,
+      "total_pnl": 331.4,
+      "closed": 88,
+      "open": 1,
       "grade": "B"
     },
     "weather_temperature": {
@@ -145,7 +145,7 @@
     }
   },
   "consecutive_losses": {
-    "momentum": 3,
+    "momentum": 4,
     "fade": 0,
     "mean_reversion": 5,
     "volume_surge": 2,

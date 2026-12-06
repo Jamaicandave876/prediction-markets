@@ -3408,5 +3408,50 @@
     "exit_time": "2026-12-05 22:13 UTC",
     "exit_reason": "target_hit",
     "pnl_pp": 0.0
+  },
+  {
+    "market_id": "dZglOdyZyS",
+    "question": "Will Europe have at least 5% of the world's compute in Q4 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 40.3,
+    "entry_time": "2026-12-06 05:14 UTC",
+    "drift_score": -16.88,
+    "url": "https://manifold.markets/brod/will-europe-have-at-least-5-of-the",
+    "stake": 39.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
+  },
+  {
+    "market_id": "SUy5dcs2Q0",
+    "question": "If there is a vote on Donald Trump Impeachment in 2027, will any Republican vote yes or to convict?",
+    "direction": "BUY YES",
+    "entry_prob": 69.1,
+    "entry_time": "2026-12-06 05:14 UTC",
+    "drift_score": 14.63,
+    "url": "https://manifold.markets/Jack1/if-there-is-a-vote-on-impeaching-do-dZ8pdsqRhs",
+    "stake": 39.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
+  },
+  {
+    "market_id": "SnlcRqLlL9",
+    "question": "Will Time release a shortlist for 2026 person of the year?",
+    "direction": "BUY YES",
+    "entry_prob": 49.0,
+    "entry_time": "2026-12-06 05:14 UTC",
+    "drift_score": 12.71,
+    "url": "https://manifold.markets/Jack1/will-time-release-a-shortlist-for-2-hL8pn88QAQ",
+    "stake": 39.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
   }
 ]

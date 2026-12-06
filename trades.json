@@ -3341,11 +3341,11 @@
     "drift_score": -22.05,
     "url": "https://manifold.markets/Ernie/collatz-conjecture-resolved-by-mid",
     "stake": 46.6,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 39.6,
+    "exit_time": "2026-12-06 14:59 UTC",
+    "exit_reason": "trailing_stop",
+    "pnl_pp": -0.7,
     "peak_pnl": 12.899999999999999
   },
   {
@@ -3437,7 +3437,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 1.4000000000000057
   },
   {
     "market_id": "SnlcRqLlL9",
@@ -3452,6 +3453,7 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 1.0
   }
 ]

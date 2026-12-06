@@ -1302,19 +1302,28 @@
       "old": 3.5,
       "new": 3.8,
       "reason": "System WR 0% < 40% \u2014 tighten signals"
+    },
+    {
+      "param": "MIN_DRIFT_SCORE",
+      "old": 3.8,
+      "new": 4.1,
+      "reason": "System WR 10% < 40% \u2014 tighten signals"
     }
   ],
   "paused": {
-    "mean_reversion": false,
-    "contrarian": false,
+    "mean_reversion": true,
+    "contrarian": true,
     "liquidation": false,
-    "calibration": false,
+    "calibration": true,
     "sentiment_divergence": false,
     "smart_money": true,
     "momentum": false
   },
   "consecutive_losses": {},
   "pause_start": {
-    "smart_money": "2026-12-06 05:14 UTC"
+    "smart_money": "2026-12-06 05:14 UTC",
+    "mean_reversion": "2026-12-06 14:59 UTC",
+    "contrarian": "2026-12-06 14:59 UTC",
+    "calibration": "2026-12-06 14:59 UTC"
   }
 }

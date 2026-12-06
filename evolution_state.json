@@ -78,7 +78,7 @@
     "sentiment": {
       "target_hit": 120,
       "stopped_out": 133,
-      "trailing_stop": 20,
+      "trailing_stop": 21,
       "stale": 57,
       "resolved_loss": 2
     },
@@ -90,7 +90,7 @@
       "resolved_loss": 2
     },
     "momentum": {
-      "trailing_stop": 10,
+      "trailing_stop": 11,
       "reversal": 50,
       "target_hit": 56,
       "stale": 54,
@@ -188,13 +188,13 @@
       "slow_trade": 58
     },
     "breakout": {
-      "mid_prob_entry": 44,
+      "mid_prob_entry": 45,
       "fast_trade": 42,
       "yes_direction": 47,
       "strong_signal": 42,
       "weak_signal": 9,
       "low_prob_entry": 19,
-      "no_direction": 36,
+      "no_direction": 37,
       "high_prob_entry": 20,
       "slow_trade": 18
     },
@@ -1193,58 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "smart_money",
-      "market_id": "2qyUUC8snq",
-      "outcome": "big_loss",
-      "pnl_pp": -5.6,
-      "exit_reason": "stale",
-      "duration_hours": 48.4,
-      "traits": [
-        "mid_prob_entry",
-        "yes_direction"
-      ],
-      "entry_prob": 59.0,
-      "direction": "BUY YES",
-      "timestamp": "2026-11-13 13:44 UTC",
-      "lesson": "Smart $: Held too long with no resolution. Consider shorter max_days."
-    },
-    {
-      "bot": "smart_money",
-      "market_id": "Ld2c9LR8ps",
-      "outcome": "small_loss",
-      "pnl_pp": 0.0,
-      "exit_reason": "target_hit",
-      "duration_hours": 9.2,
-      "traits": [
-        "low_prob_entry",
-        "fast_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 16.1,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-13 13:44 UTC",
-      "lesson": "Smart $: small loss via target_hit. PnL: +0.0pp in 9h."
-    },
-    {
-      "bot": "sentiment",
-      "market_id": "UEOtIqzyAP",
-      "outcome": "small_loss",
-      "pnl_pp": 0.0,
-      "exit_reason": "target_hit",
-      "duration_hours": 9.2,
-      "traits": [
-        "low_prob_entry",
-        "fast_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 25.1,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-13 13:44 UTC",
-      "lesson": "Sentiment: small loss via target_hit. PnL: +0.0pp in 9h."
-    },
     {
       "bot": "momentum",
       "market_id": "2puCpRCuzd",
@@ -2946,6 +2894,56 @@
       "direction": "BUY YES",
       "timestamp": "2026-12-06 05:14 UTC",
       "lesson": "Sentiment: small loss via stale. PnL: +0.0pp in 100h."
+    },
+    {
+      "bot": "momentum",
+      "market_id": "EzzSlU5hdn",
+      "outcome": "small_loss",
+      "pnl_pp": -0.7,
+      "exit_reason": "trailing_stop",
+      "duration_hours": 187.6,
+      "traits": [
+        "mid_prob_entry",
+        "slow_trade",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 38.9,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-06 14:59 UTC",
+      "lesson": "Momentum: Had profit but trailing stop was too tight. Consider widening trail."
+    },
+    {
+      "bot": "breakout",
+      "market_id": "RyRN8S9zcd",
+      "outcome": "strong_win",
+      "pnl_pp": 8.1,
+      "exit_reason": "stale",
+      "duration_hours": 48.8,
+      "traits": [
+        "mid_prob_entry",
+        "no_direction"
+      ],
+      "entry_prob": 33.1,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-06 14:59 UTC",
+      "lesson": "Breakout: strong win via stale. PnL: +8.1pp in 49h."
+    },
+    {
+      "bot": "sentiment",
+      "market_id": "P0d9p58gg9",
+      "outcome": "small_loss",
+      "pnl_pp": -1.3,
+      "exit_reason": "trailing_stop",
+      "duration_hours": 33.4,
+      "traits": [
+        "mid_prob_entry",
+        "yes_direction"
+      ],
+      "entry_prob": 33.3,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-06 14:59 UTC",
+      "lesson": "Sentiment: Had profit but trailing stop was too tight. Consider widening trail."
     }
   ],
   "regime": "cautious",
@@ -3066,7 +3064,7 @@
     }
   ],
   "bot_confidence": {
-    "momentum": 0.37,
+    "momentum": 0.33,
     "fade": 0.65,
     "mean_reversion": 0.1,
     "volume_surge": 0.2,
@@ -3075,7 +3073,7 @@
     "close_gravity": 0.2,
     "fresh_sniper": 0.2,
     "stability": 0.1,
-    "breakout": 0.71,
+    "breakout": 0.75,
     "calibration": 0.1,
     "reversal": 0.2,
     "smart_money": 0.33,
@@ -3091,6 +3089,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-06 05:14 UTC",
-  "generation": 1397
+  "last_evolution": "2026-12-06 14:59 UTC",
+  "generation": 1398
 }
