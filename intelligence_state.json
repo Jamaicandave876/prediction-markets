@@ -1308,6 +1308,12 @@
       "old": 3.8,
       "new": 4.1,
       "reason": "System WR 10% < 40% \u2014 tighten signals"
+    },
+    {
+      "param": "MIN_DRIFT_SCORE",
+      "old": 4.1,
+      "new": 4.4,
+      "reason": "System WR 10% < 40% \u2014 tighten signals"
     }
   ],
   "paused": {
