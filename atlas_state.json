@@ -23,7 +23,7 @@
       "avg_pnl": 5.8,
       "total_pnl": 617.1,
       "closed": 216,
-      "open": 3,
+      "open": 6,
       "grade": "D"
     },
     "fade": {
@@ -161,5 +161,5 @@
     "weather_divergence": 0
   },
   "regime": "adverse",
-  "last_report": "2026-12-05 05:35 UTC"
+  "last_report": "2026-12-06 05:14 UTC"
 }

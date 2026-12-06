@@ -1,5 +1,5 @@
 {
-  "last_report": "2026-12-05 05:35 UTC",
+  "last_report": "2026-12-06 05:14 UTC",
   "adjustments": [
     {
       "param": "MIN_DRIFT_SCORE",
@@ -1296,21 +1296,25 @@
       "old": 3.2,
       "new": 3.5,
       "reason": "System WR 20% < 40% \u2014 tighten signals"
+    },
+    {
+      "param": "MIN_DRIFT_SCORE",
+      "old": 3.5,
+      "new": 3.8,
+      "reason": "System WR 0% < 40% \u2014 tighten signals"
     }
   ],
   "paused": {
-    "mean_reversion": true,
-    "contrarian": true,
+    "mean_reversion": false,
+    "contrarian": false,
     "liquidation": false,
-    "calibration": true,
+    "calibration": false,
     "sentiment_divergence": false,
-    "smart_money": false,
+    "smart_money": true,
     "momentum": false
   },
   "consecutive_losses": {},
   "pause_start": {
-    "mean_reversion": "2026-12-04 03:48 UTC",
-    "contrarian": "2026-12-04 03:48 UTC",
-    "calibration": "2026-12-04 03:48 UTC"
+    "smart_money": "2026-12-06 05:14 UTC"
   }
 }

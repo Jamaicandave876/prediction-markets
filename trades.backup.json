@@ -3217,11 +3217,11 @@
     "drift_score": -14.26,
     "url": "https://manifold.markets/Jack1/is-the-2028-republican-president-an",
     "stake": 63.3,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 40.8,
+    "exit_time": "2026-12-05 22:13 UTC",
+    "exit_reason": "stale",
+    "pnl_pp": 0.0
   },
   {
     "market_id": "6hNZc0thlg",
@@ -3388,11 +3388,11 @@
     "drift_score": -52.29,
     "url": "https://manifold.markets/redcat/will-philinesgrosserbruders-net-wor",
     "stake": 68.9,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 16.7,
+    "exit_time": "2026-12-05 22:13 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 0.0
   },
   {
     "market_id": "QhcIO8CgnA",
@@ -3403,10 +3403,10 @@
     "drift_score": -4.22,
     "url": "https://manifold.markets/Bayesian/claude-6-released-in-2026",
     "stake": 68.9,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 20.1,
+    "exit_time": "2026-12-05 22:13 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 0.0
   }
 ]
