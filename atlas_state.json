@@ -2,7 +2,7 @@
   "paused": {
     "fresh_sniper": false,
     "whale": false,
-    "momentum": false,
+    "momentum": true,
     "fade": false,
     "mean_reversion": false,
     "volume_surge": false,
@@ -15,15 +15,17 @@
     "weather_storm": false,
     "weather_divergence": false
   },
-  "pause_start": {},
+  "pause_start": {
+    "momentum": "2026-12-07 18:05 UTC"
+  },
   "bot_scores": {
     "momentum": {
-      "score": 49.4,
+      "score": 47.6,
       "win_rate": 30.0,
-      "avg_pnl": 5.7,
-      "total_pnl": 616.4,
-      "closed": 217,
-      "open": 5,
+      "avg_pnl": 4.8,
+      "total_pnl": 588.9,
+      "closed": 219,
+      "open": 3,
       "grade": "D"
     },
     "fade": {
@@ -99,12 +101,12 @@
       "grade": "F"
     },
     "breakout": {
-      "score": 78.2,
-      "win_rate": 70.0,
-      "avg_pnl": 8.1,
-      "total_pnl": 331.4,
-      "closed": 88,
-      "open": 1,
+      "score": 68.7,
+      "win_rate": 60.0,
+      "avg_pnl": 6.4,
+      "total_pnl": 330.3,
+      "closed": 89,
+      "open": 0,
       "grade": "B"
     },
     "weather_temperature": {
@@ -145,7 +147,7 @@
     }
   },
   "consecutive_losses": {
-    "momentum": 4,
+    "momentum": 6,
     "fade": 0,
     "mean_reversion": 5,
     "volume_surge": 2,
@@ -154,7 +156,7 @@
     "close_gravity": 1,
     "fresh_sniper": 1,
     "stability": 2,
-    "breakout": 0,
+    "breakout": 1,
     "weather_temperature": 0,
     "weather_precipitation": 0,
     "weather_storm": 0,

@@ -3310,11 +3310,11 @@
     "drift_score": 11.3,
     "url": "https://manifold.markets/andrew91572/will-slaughterhouse-ever-fall-out-o",
     "stake": 50.7,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 54.0,
+    "exit_time": "2026-12-07 18:04 UTC",
+    "exit_reason": "stale",
+    "pnl_pp": -1.6
   },
   {
     "market_id": "6SZSCA8O58",
@@ -3449,11 +3449,11 @@
     "drift_score": 12.71,
     "url": "https://manifold.markets/Jack1/will-time-release-a-shortlist-for-2-hL8pn88QAQ",
     "stake": 39.7,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 23.1,
+    "exit_time": "2026-12-07 18:04 UTC",
+    "exit_reason": "reversal",
+    "pnl_pp": -25.9,
     "peak_pnl": 1.0
   }
 ]

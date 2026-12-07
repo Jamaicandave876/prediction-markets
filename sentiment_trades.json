@@ -5911,5 +5911,24 @@
     "divergence_score": 4.38,
     "signal_strength": 0.88,
     "peak_pnl": 3.4000000000000057
+  },
+  {
+    "market_id": "q0UtZR958I",
+    "question": "Will the S&P500 close below $7k before EOY 2027?",
+    "direction": "BUY YES",
+    "entry_prob": 63.6,
+    "entry_time": "2026-12-07 18:05 UTC",
+    "url": "https://manifold.markets/Jack1/will-the-sp500-close-below-7k-befor",
+    "stake": 91.5,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "NO",
+    "crowd_pct": 64.7,
+    "price_move": 18.6,
+    "divergence_score": 12.04,
+    "signal_strength": 1.5
   }
 ]
