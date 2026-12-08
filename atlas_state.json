@@ -20,12 +20,12 @@
   },
   "bot_scores": {
     "momentum": {
-      "score": 47.6,
-      "win_rate": 30.0,
-      "avg_pnl": 4.8,
-      "total_pnl": 588.9,
-      "closed": 219,
-      "open": 3,
+      "score": 39.1,
+      "win_rate": 20.0,
+      "avg_pnl": 3.6,
+      "total_pnl": 577.9,
+      "closed": 220,
+      "open": 2,
       "grade": "D"
     },
     "fade": {
@@ -147,7 +147,7 @@
     }
   },
   "consecutive_losses": {
-    "momentum": 6,
+    "momentum": 7,
     "fade": 0,
     "mean_reversion": 5,
     "volume_surge": 2,
@@ -163,5 +163,5 @@
     "weather_divergence": 0
   },
   "regime": "adverse",
-  "last_report": "2026-12-07 05:40 UTC"
+  "last_report": "2026-12-08 06:58 UTC"
 }

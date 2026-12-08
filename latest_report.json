@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-07 18:05 UTC",
+  "timestamp": "2026-12-08 06:58 UTC",
   "regime": "adverse",
-  "pnl_7d": 92.4,
-  "total_open": 4,
-  "total_closed": 441,
-  "total_pnl": 1325.9,
+  "pnl_7d": 81.4,
+  "total_open": 3,
+  "total_closed": 442,
+  "total_pnl": 1314.9,
   "bots": [
     {
       "name": "breakout",
@@ -82,13 +82,13 @@
       "name": "momentum",
       "display": "Momentum",
       "grade": "D",
-      "score": 47.6,
-      "win_rate": 30.0,
-      "total_pnl": 588.9,
-      "open": 3,
-      "closed": 219,
+      "score": 39.1,
+      "win_rate": 20.0,
+      "total_pnl": 577.9,
+      "open": 2,
+      "closed": 220,
       "paused": true,
-      "consecutive_losses": 6
+      "consecutive_losses": 7
     },
     {
       "name": "whale",
@@ -175,15 +175,6 @@
       "consecutive_losses": 1
     }
   ],
-  "warnings": [
-    "Momentum PAUSED \u2014 6 consecutive losses"
-  ],
-  "adjustments": [
-    {
-      "param": "MIN_DRIFT_SCORE",
-      "old": 4.7,
-      "new": 5.0,
-      "reason": "Momentum WR 30% < 40% \u2014 tightening"
-    }
-  ]
+  "warnings": [],
+  "adjustments": []
 }
