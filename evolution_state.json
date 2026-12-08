@@ -199,9 +199,9 @@
       "slow_trade": 18
     },
     "fade": {
-      "mid_prob_entry": 20,
-      "no_direction": 16,
-      "strong_signal": 49,
+      "mid_prob_entry": 21,
+      "no_direction": 17,
+      "strong_signal": 50,
       "slow_trade": 5,
       "yes_direction": 33,
       "low_prob_entry": 21,
@@ -1193,24 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "smart_money",
-      "market_id": "5zlSuz5uPg",
-      "outcome": "small_loss",
-      "pnl_pp": 0.0,
-      "exit_reason": "target_hit",
-      "duration_hours": 6.8,
-      "traits": [
-        "low_prob_entry",
-        "fast_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 22.6,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-14 19:39 UTC",
-      "lesson": "Smart $: small loss via target_hit. PnL: +0.0pp in 7h."
-    },
     {
       "bot": "smart_money",
       "market_id": "QZh8OpyUU8",
@@ -2939,6 +2921,23 @@
       "direction": "BUY YES",
       "timestamp": "2026-12-08 06:57 UTC",
       "lesson": "Smart $: small win via stale. PnL: +1.5pp in 50h."
+    },
+    {
+      "bot": "fade",
+      "market_id": "ySPQ90AOs0",
+      "outcome": "strong_win",
+      "pnl_pp": 23.2,
+      "exit_reason": "normalized",
+      "duration_hours": 78.0,
+      "traits": [
+        "mid_prob_entry",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 42.3,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-08 21:02 UTC",
+      "lesson": "Fade: Strong signal \u2192 strong win. Keep trusting high-confidence entries."
     }
   ],
   "regime": "cautious",
@@ -3060,7 +3059,7 @@
   ],
   "bot_confidence": {
     "momentum": 0.27,
-    "fade": 0.65,
+    "fade": 0.69,
     "mean_reversion": 0.1,
     "volume_surge": 0.2,
     "whale": 0.23,
@@ -3084,6 +3083,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-08 06:58 UTC",
-  "generation": 1402
+  "last_evolution": "2026-12-08 21:04 UTC",
+  "generation": 1403
 }

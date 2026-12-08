@@ -1,11 +1,23 @@
 {
-  "timestamp": "2026-12-08 06:58 UTC",
+  "timestamp": "2026-12-08 21:04 UTC",
   "regime": "adverse",
-  "pnl_7d": 81.4,
-  "total_open": 3,
-  "total_closed": 442,
-  "total_pnl": 1314.9,
+  "pnl_7d": 104.6,
+  "total_open": 2,
+  "total_closed": 443,
+  "total_pnl": 1338.1,
   "bots": [
+    {
+      "name": "fade",
+      "display": "Fade",
+      "grade": "B",
+      "score": 69.9,
+      "win_rate": 60.0,
+      "total_pnl": 591.6,
+      "open": 0,
+      "closed": 58,
+      "paused": false,
+      "consecutive_losses": 0
+    },
     {
       "name": "breakout",
       "display": "Breakout",
@@ -17,18 +29,6 @@
       "closed": 89,
       "paused": false,
       "consecutive_losses": 1
-    },
-    {
-      "name": "fade",
-      "display": "Fade",
-      "grade": "B",
-      "score": 67.6,
-      "win_rate": 60.0,
-      "total_pnl": 568.4,
-      "open": 1,
-      "closed": 57,
-      "paused": false,
-      "consecutive_losses": 0
     },
     {
       "name": "weather_temperature",
@@ -87,7 +87,7 @@
       "total_pnl": 577.9,
       "open": 2,
       "closed": 220,
-      "paused": true,
+      "paused": false,
       "consecutive_losses": 7
     },
     {
@@ -175,6 +175,8 @@
       "consecutive_losses": 1
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Momentum AUTO-UNPAUSED after 1 days"
+  ],
   "adjustments": []
 }
