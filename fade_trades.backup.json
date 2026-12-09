@@ -1037,10 +1037,10 @@
     "entry_time": "2026-12-05 15:00 UTC",
     "url": "https://manifold.markets/theman/will-anthropic-ant-close-above-1300",
     "stake": 57.0,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 19.1,
+    "exit_time": "2026-12-08 21:02 UTC",
+    "exit_reason": "normalized",
+    "pnl_pp": 23.2
   }
 ]

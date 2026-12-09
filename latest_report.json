@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08 21:04 UTC",
+  "timestamp": "2026-12-09 08:59 UTC",
   "regime": "adverse",
   "pnl_7d": 104.6,
   "total_open": 2,
@@ -87,7 +87,7 @@
       "total_pnl": 577.9,
       "open": 2,
       "closed": 220,
-      "paused": false,
+      "paused": true,
       "consecutive_losses": 7
     },
     {
@@ -176,7 +176,7 @@
     }
   ],
   "warnings": [
-    "Momentum AUTO-UNPAUSED after 1 days"
+    "Momentum PAUSED \u2014 7 consecutive losses"
   ],
   "adjustments": []
 }
