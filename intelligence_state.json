@@ -1,5 +1,5 @@
 {
-  "last_report": "2026-12-09 08:59 UTC",
+  "last_report": "2026-12-10 12:27 UTC",
   "adjustments": [
     {
       "param": "MIN_DRIFT_SCORE",
@@ -1335,12 +1335,13 @@
     "calibration": true,
     "sentiment_divergence": false,
     "smart_money": false,
-    "momentum": false
+    "momentum": true
   },
   "consecutive_losses": {},
   "pause_start": {
     "mean_reversion": "2026-12-09 08:59 UTC",
     "contrarian": "2026-12-09 08:59 UTC",
-    "calibration": "2026-12-09 08:59 UTC"
+    "calibration": "2026-12-09 08:59 UTC",
+    "momentum": "2026-12-10 12:27 UTC"
   }
 }

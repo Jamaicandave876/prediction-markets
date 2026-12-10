@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-09 23:55 UTC",
+  "timestamp": "2026-12-10 12:27 UTC",
   "regime": "adverse",
-  "pnl_7d": 104.6,
-  "total_open": 2,
+  "pnl_7d": 35.6,
+  "total_open": 4,
   "total_closed": 443,
   "total_pnl": 1338.1,
   "bots": [
@@ -85,9 +85,9 @@
       "score": 39.1,
       "win_rate": 20.0,
       "total_pnl": 577.9,
-      "open": 2,
+      "open": 4,
       "closed": 220,
-      "paused": true,
+      "paused": false,
       "consecutive_losses": 7
     },
     {
@@ -175,6 +175,8 @@
       "consecutive_losses": 1
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Momentum AUTO-UNPAUSED after 1 days"
+  ],
   "adjustments": []
 }
