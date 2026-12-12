@@ -3469,7 +3469,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 0.10000000000000142
   },
   {
     "market_id": "plQtOpI0sP",
@@ -3480,10 +3481,11 @@
     "drift_score": 14.94,
     "url": "https://manifold.markets/BayesianTom/will-sindarov-defend-his-world-ches",
     "stake": 39.5,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 82.9,
+    "exit_time": "2026-12-11 07:24 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 8.7,
+    "peak_pnl": 8.700000000000003
   }
 ]
