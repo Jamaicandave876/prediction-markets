@@ -1664,5 +1664,23 @@
     "breakout_move": 7.1,
     "breakout_strength": 6.2,
     "signal_strength": 1.5
+  },
+  {
+    "market_id": "nutZZsy0tt",
+    "question": "Will a rogue AI incident clearly worse than the July 2026 Hugging Face incident happen before 2029?",
+    "direction": "BUY YES",
+    "entry_prob": 81.7,
+    "entry_time": "2026-12-12 17:36 UTC",
+    "url": "https://manifold.markets/LavrovAndrey/will-a-rogue-ai-incident-clearly-wo",
+    "stake": 154.9,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "baseline_range": 2.8,
+    "breakout_move": 11.9,
+    "breakout_strength": 4.2,
+    "signal_strength": 1.4010609910175427
   }
 ]
