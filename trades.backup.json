@@ -3325,11 +3325,11 @@
     "drift_score": -37.1,
     "url": "https://manifold.markets/Ernie/will-sholto-douglas-leave-anthropic",
     "stake": 46.6,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 23.9,
+    "exit_time": "2026-12-13 07:14 UTC",
+    "exit_reason": "stale",
+    "pnl_pp": 7.5,
     "peak_pnl": 7.5
   },
   {

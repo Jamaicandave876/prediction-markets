@@ -18,13 +18,13 @@
   "pause_start": {},
   "bot_scores": {
     "momentum": {
-      "score": 42.3,
+      "score": 33.8,
       "win_rate": 30.0,
-      "avg_pnl": 2.2,
-      "total_pnl": 594.1,
-      "closed": 222,
-      "open": 6,
-      "grade": "D"
+      "avg_pnl": -2.1,
+      "total_pnl": 596.1,
+      "closed": 223,
+      "open": 5,
+      "grade": "F"
     },
     "fade": {
       "score": 69.9,

@@ -3512,12 +3512,12 @@
     "drift_score": -47.55,
     "url": "https://manifold.markets/Ernie/will-levent-alpoge-win-and-accept-a",
     "stake": 53.5,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
-    "peak_pnl": 0.10000000000000142
+    "status": "closed",
+    "exit_prob": 21.8,
+    "exit_time": "2026-12-14 00:23 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 2.0,
+    "peak_pnl": 2.0
   },
   {
     "market_id": "nIZS9Odtc9",

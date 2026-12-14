@@ -5940,15 +5940,16 @@
     "entry_time": "2026-12-13 07:14 UTC",
     "url": "https://manifold.markets/brod/will-ant-move-at-least-50-in-one-da",
     "stake": 154.7,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 15.1,
+    "exit_time": "2026-12-14 00:24 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 0.4,
     "crowd_dir": "YES",
     "crowd_pct": 60.0,
     "price_move": -34.5,
     "divergence_score": 20.7,
-    "signal_strength": 1.5
+    "signal_strength": 1.5,
+    "peak_pnl": 0.40000000000000036
   }
 ]
