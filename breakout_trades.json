@@ -1683,5 +1683,23 @@
     "breakout_strength": 4.2,
     "signal_strength": 1.4010609910175427,
     "peak_pnl": 2.700000000000003
+  },
+  {
+    "market_id": "t9nLp6Os0E",
+    "question": "Will Anthropic release a new Claude Opus or Fable model before December 21, 2026?",
+    "direction": "BUY YES",
+    "entry_prob": 31.2,
+    "entry_time": "2026-12-16 19:14 UTC",
+    "url": "https://manifold.markets/winged_one/will-anthropic-release-a-new-claude-9t89yCc6qc",
+    "stake": 51.0,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "baseline_range": 3.2,
+    "breakout_move": 9.2,
+    "breakout_strength": 2.8,
+    "signal_strength": 0.9438208620042648
   }
 ]
