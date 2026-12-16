@@ -5951,5 +5951,24 @@
     "divergence_score": 20.7,
     "signal_strength": 1.5,
     "peak_pnl": 0.40000000000000036
+  },
+  {
+    "market_id": "cuLgAIsqNy",
+    "question": "Will ANT move at least 50% in one day by EOY 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 15.1,
+    "entry_time": "2026-12-14 18:18 UTC",
+    "url": "https://manifold.markets/brod/will-ant-move-at-least-50-in-one-da",
+    "stake": 153.4,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "YES",
+    "crowd_pct": 64.7,
+    "price_move": -34.9,
+    "divergence_score": 22.57,
+    "signal_strength": 1.5
   }
 ]

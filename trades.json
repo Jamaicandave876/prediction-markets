@@ -3532,7 +3532,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 2.799999999999997
   },
   {
     "market_id": "8P9ttSL9t9",
