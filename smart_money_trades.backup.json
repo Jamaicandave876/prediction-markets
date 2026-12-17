@@ -13591,5 +13591,24 @@
     "conviction_score": 2.0,
     "signal_strength": 0.67,
     "peak_pnl": 1.5
+  },
+  {
+    "market_id": "0NPg0LPUhE",
+    "question": "Venezuela leader end of 2026? [Polymarket]",
+    "direction": "BUY YES",
+    "entry_prob": 83.2,
+    "entry_time": "2026-12-17 01:40 UTC",
+    "url": "https://manifold.markets/MonicaLewinsky/venezuela-leader-end-of-2026-polyma",
+    "stake": 154.4,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "smart_user_bets": 2,
+    "smart_user_mana": 2850,
+    "price_impact": 43.0,
+    "conviction_score": 98.0,
+    "signal_strength": 1.5
   }
 ]
