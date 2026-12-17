@@ -13610,5 +13610,24 @@
     "price_impact": 43.0,
     "conviction_score": 98.0,
     "signal_strength": 1.5
+  },
+  {
+    "market_id": "dzn9SN8nZN",
+    "question": "Will the UK Abolish the House of Lords before 2030?",
+    "direction": "BUY NO",
+    "entry_prob": 33.1,
+    "entry_time": "2026-12-17 17:30 UTC",
+    "url": "https://manifold.markets/JimD/will-the-uk-abolish-the-house-of-lo",
+    "stake": 123.5,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "smart_user_bets": 4,
+    "smart_user_mana": 292,
+    "price_impact": 15.9,
+    "conviction_score": 7.41,
+    "signal_strength": 1.5
   }
 ]

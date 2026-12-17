@@ -99,12 +99,12 @@
       "grade": "F"
     },
     "breakout": {
-      "score": 75.4,
+      "score": 72.3,
       "win_rate": 70.0,
-      "avg_pnl": 6.7,
-      "total_pnl": 333.0,
-      "closed": 90,
-      "open": 1,
+      "avg_pnl": 5.2,
+      "total_pnl": 317.7,
+      "closed": 91,
+      "open": 0,
       "grade": "B"
     },
     "weather_temperature": {
@@ -154,7 +154,7 @@
     "close_gravity": 1,
     "fresh_sniper": 1,
     "stability": 2,
-    "breakout": 0,
+    "breakout": 1,
     "weather_temperature": 0,
     "weather_precipitation": 0,
     "weather_storm": 0,

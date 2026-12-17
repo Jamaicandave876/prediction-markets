@@ -128,7 +128,7 @@
       "stale": 5
     },
     "breakout": {
-      "stopped_out": 29,
+      "stopped_out": 30,
       "target_hit": 10,
       "stale": 10
     },
@@ -1193,24 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "smart_money",
-      "market_id": "LQCgNhqSRs",
-      "outcome": "big_loss",
-      "pnl_pp": -6.9,
-      "exit_reason": "trailing_stop",
-      "duration_hours": 23.9,
-      "traits": [
-        "mid_prob_entry",
-        "fast_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 36.7,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-21 01:55 UTC",
-      "lesson": "Smart $: big loss via trailing_stop. PnL: -6.9pp in 24h."
-    },
     {
       "bot": "smart_money",
       "market_id": "ypOdqhlqA5",
@@ -2941,6 +2923,23 @@
       "direction": "BUY YES",
       "timestamp": "2026-12-17 09:07 UTC",
       "lesson": "Smart $: small loss via target_hit. PnL: +0.0pp in 7h."
+    },
+    {
+      "bot": "breakout",
+      "market_id": "t9nLp6Os0E",
+      "outcome": "big_loss",
+      "pnl_pp": -15.3,
+      "exit_reason": "stopped_out",
+      "duration_hours": 22.3,
+      "traits": [
+        "mid_prob_entry",
+        "fast_trade",
+        "yes_direction"
+      ],
+      "entry_prob": 31.2,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-17 17:30 UTC",
+      "lesson": "Breakout: big loss via stopped_out. PnL: -15.3pp in 22h."
     }
   ],
   "regime": "cautious",
@@ -3070,7 +3069,7 @@
     "close_gravity": 0.2,
     "fresh_sniper": 0.2,
     "stability": 0.1,
-    "breakout": 0.75,
+    "breakout": 0.65,
     "calibration": 0.1,
     "reversal": 0.2,
     "smart_money": 0.56,
@@ -3086,6 +3085,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-17 09:07 UTC",
-  "generation": 1416
+  "last_evolution": "2026-12-17 17:31 UTC",
+  "generation": 1417
 }
