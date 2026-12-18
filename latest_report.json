@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-18 03:33 UTC",
+  "timestamp": "2026-12-18 11:52 UTC",
   "regime": "adverse",
-  "pnl_7d": 5.6,
+  "pnl_7d": -3.1,
   "total_open": 5,
   "total_closed": 448,
   "total_pnl": 1343.7,
@@ -176,5 +176,12 @@
     }
   ],
   "warnings": [],
-  "adjustments": []
+  "adjustments": [
+    {
+      "param": "MIN_DRIFT_SCORE",
+      "old": 4.7,
+      "new": 5.0,
+      "reason": "Momentum WR 30% < 40% \u2014 tightening"
+    }
+  ]
 }

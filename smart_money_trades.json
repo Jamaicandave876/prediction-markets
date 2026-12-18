@@ -13629,7 +13629,7 @@
     "price_impact": 15.9,
     "conviction_score": 7.41,
     "signal_strength": 1.5,
-    "peak_pnl": 1.4000000000000021
+    "peak_pnl": 2.5
   },
   {
     "market_id": "gp28ZcLNhy",
@@ -13650,5 +13650,24 @@
     "conviction_score": 7.23,
     "signal_strength": 1.5,
     "peak_pnl": 0.10000000000000142
+  },
+  {
+    "market_id": "CpAZS8Nutt",
+    "question": "Will Jon Ossoff officially announce a 2028 presidential run before EOD March 31 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 33.0,
+    "entry_time": "2026-12-18 11:51 UTC",
+    "url": "https://manifold.markets/ManifoldPolitics/will-jon-ossoff-officially-announce",
+    "stake": 95.0,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "smart_user_bets": 2,
+    "smart_user_mana": 213,
+    "price_impact": 20.2,
+    "conviction_score": 3.44,
+    "signal_strength": 1.15
   }
 ]
