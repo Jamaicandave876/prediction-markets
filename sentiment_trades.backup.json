@@ -5990,5 +5990,24 @@
     "price_move": -6.6,
     "divergence_score": 4.64,
     "signal_strength": 0.93
+  },
+  {
+    "market_id": "0NPg0LPUhE",
+    "question": "Will Maduro be the Leader of Venezuela at the end of 2026? [Polymarket]",
+    "direction": "BUY YES",
+    "entry_prob": 62.3,
+    "entry_time": "2026-12-19 03:29 UTC",
+    "url": "https://manifold.markets/MonicaLewinsky/venezuela-leader-end-of-2026-polyma",
+    "stake": 119.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "NO",
+    "crowd_pct": 75.0,
+    "price_move": 10.1,
+    "divergence_score": 7.57,
+    "signal_strength": 1.5
   }
 ]
