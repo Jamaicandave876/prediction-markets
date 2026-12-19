@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19 20:47 UTC",
+  "timestamp": "2026-12-19 23:42 UTC",
   "regime": "adverse",
-  "pnl_7d": -12.4,
-  "total_open": 11,
-  "total_closed": 449,
-  "total_pnl": 1334.4,
+  "pnl_7d": -7.2,
+  "total_open": 10,
+  "total_closed": 450,
+  "total_pnl": 1339.6,
   "bots": [
     {
       "name": "breakout",
@@ -79,6 +79,18 @@
       "consecutive_losses": 0
     },
     {
+      "name": "momentum",
+      "display": "Momentum",
+      "grade": "D",
+      "score": 39.0,
+      "win_rate": 40.0,
+      "total_pnl": 592.0,
+      "open": 10,
+      "closed": 225,
+      "paused": false,
+      "consecutive_losses": 0
+    },
+    {
       "name": "whale",
       "display": "Whale Tracker",
       "grade": "D",
@@ -89,18 +101,6 @@
       "closed": 13,
       "paused": false,
       "consecutive_losses": 0
-    },
-    {
-      "name": "momentum",
-      "display": "Momentum",
-      "grade": "F",
-      "score": 31.9,
-      "win_rate": 30.0,
-      "total_pnl": 586.8,
-      "open": 11,
-      "closed": 224,
-      "paused": false,
-      "consecutive_losses": 1
     },
     {
       "name": "fresh_sniper",
