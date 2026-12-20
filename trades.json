@@ -3605,12 +3605,12 @@
     "drift_score": -10.72,
     "url": "https://manifold.markets/Jack1/doomsday-and-dune-part-three-combin",
     "stake": 35.8,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
-    "peak_pnl": 16.2
+    "status": "closed",
+    "exit_prob": 16.1,
+    "exit_time": "2026-12-20 16:37 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 28.9,
+    "peak_pnl": 28.9
   },
   {
     "market_id": "CpAZS8Nutt",
@@ -3641,7 +3641,7 @@
     "exit_time": null,
     "exit_reason": null,
     "pnl_pp": null,
-    "peak_pnl": 0.10000000000000142
+    "peak_pnl": 0.3999999999999986
   },
   {
     "market_id": "EssdcsIPR6",
