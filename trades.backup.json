@@ -3559,11 +3559,11 @@
     "drift_score": -8.39,
     "url": "https://manifold.markets/Gen/will-i-own-a-humanoid-robot-before",
     "stake": 35.8,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 39.5,
+    "exit_time": "2026-12-19 23:40 UTC",
+    "exit_reason": "trailing_stop",
+    "pnl_pp": 5.2,
     "peak_pnl": 16.900000000000002
   },
   {
@@ -3639,7 +3639,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 0.10000000000000142
   },
   {
     "market_id": "EssdcsIPR6",
