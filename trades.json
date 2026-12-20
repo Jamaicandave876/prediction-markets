@@ -3433,11 +3433,11 @@
     "drift_score": 14.63,
     "url": "https://manifold.markets/Jack1/if-there-is-a-vote-on-impeaching-do-dZ8pdsqRhs",
     "stake": 39.7,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 70.6,
+    "exit_time": "2026-12-20 11:27 UTC",
+    "exit_reason": "stale",
+    "pnl_pp": 1.5,
     "peak_pnl": 1.5
   },
   {
@@ -3465,11 +3465,11 @@
     "drift_score": -30.44,
     "url": "https://manifold.markets/eapache/will-the-bb6-machine-be-known-by-th",
     "stake": 39.5,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 43.7,
+    "exit_time": "2026-12-20 11:27 UTC",
+    "exit_reason": "reversal",
+    "pnl_pp": -17.7,
     "peak_pnl": 0.10000000000000142
   },
   {
@@ -3610,7 +3610,7 @@
     "exit_time": null,
     "exit_reason": null,
     "pnl_pp": null,
-    "peak_pnl": 9.299999999999997
+    "peak_pnl": 16.2
   },
   {
     "market_id": "CpAZS8Nutt",
