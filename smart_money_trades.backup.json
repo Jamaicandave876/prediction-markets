@@ -13825,6 +13825,26 @@
     "smart_user_mana": 234,
     "price_impact": 12.5,
     "conviction_score": 3.52,
-    "signal_strength": 1.17
+    "signal_strength": 1.17,
+    "peak_pnl": 8.600000000000001
+  },
+  {
+    "market_id": "RdOIRdQ98Z",
+    "question": "Will ANOTHER millennium prize problem be solved in 2026?",
+    "direction": "BUY NO",
+    "entry_prob": 17.1,
+    "entry_time": "2026-12-21 00:14 UTC",
+    "url": "https://manifold.markets/BionicD0LPH1N/will-another-millennium-prize-probl-Ppt2AhOznz",
+    "stake": 154.4,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "smart_user_bets": 3,
+    "smart_user_mana": 1258,
+    "price_impact": 5.1,
+    "conviction_score": 7.71,
+    "signal_strength": 1.5
   }
 ]

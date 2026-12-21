@@ -6028,5 +6028,24 @@
     "price_move": 9.8,
     "divergence_score": 5.91,
     "signal_strength": 1.18
+  },
+  {
+    "market_id": "st9hgsOAnl",
+    "question": "Will AI writing become undetectable in 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 41.8,
+    "entry_time": "2026-12-21 00:14 UTC",
+    "url": "https://manifold.markets/jgyou/will-ai-writing-become-undetectable",
+    "stake": 75.8,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "YES",
+    "crowd_pct": 86.7,
+    "price_move": -8.2,
+    "divergence_score": 7.13,
+    "signal_strength": 1.43
   }
 ]

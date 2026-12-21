@@ -158,11 +158,11 @@
       "weak_signal": 2
     },
     "smart_money": {
-      "mid_prob_entry": 232,
-      "no_direction": 270,
-      "strong_signal": 438,
-      "fast_trade": 318,
-      "low_prob_entry": 151,
+      "mid_prob_entry": 233,
+      "no_direction": 272,
+      "strong_signal": 440,
+      "fast_trade": 320,
+      "low_prob_entry": 152,
       "yes_direction": 214,
       "high_prob_entry": 101,
       "slow_trade": 3
@@ -1193,41 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "smart_money",
-      "market_id": "t0cARPIqCc",
-      "outcome": "small_win",
-      "pnl_pp": 3.3,
-      "exit_reason": "target_hit",
-      "duration_hours": 28.7,
-      "traits": [
-        "low_prob_entry",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 23.1,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-25 03:55 UTC",
-      "lesson": "Smart $: small win via target_hit. PnL: +3.3pp in 29h."
-    },
-    {
-      "bot": "smart_money",
-      "market_id": "U9y8tOUsLh",
-      "outcome": "big_loss",
-      "pnl_pp": -14.8,
-      "exit_reason": "stopped_out",
-      "duration_hours": 8.1,
-      "traits": [
-        "high_prob_entry",
-        "fast_trade",
-        "yes_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 75.3,
-      "direction": "BUY YES",
-      "timestamp": "2026-11-25 03:55 UTC",
-      "lesson": "Smart $: big loss via stopped_out. PnL: -14.8pp in 8h."
-    },
     {
       "bot": "smart_money",
       "market_id": "ysCI2uR6hN",
@@ -2945,6 +2910,42 @@
       "direction": "BUY NO",
       "timestamp": "2026-12-20 20:59 UTC",
       "lesson": "Smart $: small win via target_hit. PnL: +0.4pp in 4h."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "h8lINtCSgz",
+      "outcome": "strong_win",
+      "pnl_pp": 21.8,
+      "exit_reason": "target_hit",
+      "duration_hours": 13.0,
+      "traits": [
+        "mid_prob_entry",
+        "fast_trade",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 35.7,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-21 09:58 UTC",
+      "lesson": "Smart $: Quick strong win \u2014 this signal pattern works well."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "RdOIRdQ98Z",
+      "outcome": "small_win",
+      "pnl_pp": 3.0,
+      "exit_reason": "target_hit",
+      "duration_hours": 9.7,
+      "traits": [
+        "low_prob_entry",
+        "fast_trade",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 17.1,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-21 09:58 UTC",
+      "lesson": "Smart $: small win via target_hit. PnL: +3.0pp in 10h."
     }
   ],
   "regime": "cautious",
@@ -3077,7 +3078,7 @@
     "breakout": 0.65,
     "calibration": 0.1,
     "reversal": 0.2,
-    "smart_money": 0.65,
+    "smart_money": 0.73,
     "time_decay": 0.23,
     "sentiment": 0.2,
     "accumulation": 0.1,
@@ -3090,6 +3091,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-21 00:15 UTC",
-  "generation": 1432
+  "last_evolution": "2026-12-21 09:58 UTC",
+  "generation": 1433
 }
