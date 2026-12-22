@@ -13856,16 +13856,17 @@
     "entry_time": "2026-12-21 09:58 UTC",
     "url": "https://manifold.markets/JussiVilleHeiskanen/gadi-eisenkot-assasinated-before-th",
     "stake": 154.4,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 13.5,
+    "exit_time": "2026-12-21 20:43 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 0.7,
     "smart_user_bets": 4,
     "smart_user_mana": 214,
     "price_impact": 14.7,
     "conviction_score": 5.03,
-    "signal_strength": 1.5
+    "signal_strength": 1.5,
+    "peak_pnl": 0.6999999999999993
   },
   {
     "market_id": "Qt85qyud0I",
@@ -13885,5 +13886,24 @@
     "price_impact": 8.5,
     "conviction_score": 2.4,
     "signal_strength": 0.8
+  },
+  {
+    "market_id": "55cy2UpdAN",
+    "question": "Will Ron DeSantis officially announce a 2028 presidential run before EOD March 31 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 30.2,
+    "entry_time": "2026-12-21 20:44 UTC",
+    "url": "https://manifold.markets/Jack1/will-ron-desantis-officially-announ",
+    "stake": 153.0,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "smart_user_bets": 2,
+    "smart_user_mana": 822,
+    "price_impact": 26.7,
+    "conviction_score": 17.53,
+    "signal_strength": 1.5
   }
 ]
