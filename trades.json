@@ -3653,10 +3653,11 @@
     "drift_score": -56.61,
     "url": "https://manifold.markets/LavrovAndrey/will-an-aidiscovered-potential-cure",
     "stake": 35.8,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 19.9,
+    "exit_time": "2026-12-22 09:44 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 2.6,
+    "peak_pnl": 2.6000000000000014
   }
 ]

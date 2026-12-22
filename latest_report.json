@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-22 02:32 UTC",
+  "timestamp": "2026-12-22 09:46 UTC",
   "regime": "adverse",
-  "pnl_7d": -6.7,
-  "total_open": 7,
-  "total_closed": 453,
-  "total_pnl": 1352.3,
+  "pnl_7d": -4.1,
+  "total_open": 6,
+  "total_closed": 454,
+  "total_pnl": 1354.9,
   "bots": [
     {
       "name": "breakout",
@@ -33,12 +33,12 @@
     {
       "name": "momentum",
       "display": "Momentum",
-      "grade": "C",
-      "score": 54.0,
-      "win_rate": 60.0,
-      "total_pnl": 604.7,
-      "open": 7,
-      "closed": 228,
+      "grade": "B",
+      "score": 65.7,
+      "win_rate": 70.0,
+      "total_pnl": 607.3,
+      "open": 6,
+      "closed": 229,
       "paused": false,
       "consecutive_losses": 0
     },
@@ -176,5 +176,12 @@
     }
   ],
   "warnings": [],
-  "adjustments": []
+  "adjustments": [
+    {
+      "param": "MIN_DRIFT_SCORE",
+      "old": 4.4,
+      "new": 4.1,
+      "reason": "Momentum WR 70% > 65% \u2014 loosening"
+    }
+  ]
 }
