@@ -6048,5 +6048,24 @@
     "divergence_score": 7.13,
     "signal_strength": 1.43,
     "peak_pnl": 8.899999999999999
+  },
+  {
+    "market_id": "55cy2UpdAN",
+    "question": "Will Ron DeSantis officially announce a 2028 presidential run before EOD March 31 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 29.2,
+    "entry_time": "2026-12-22 18:38 UTC",
+    "url": "https://manifold.markets/Jack1/will-ron-desantis-officially-announ",
+    "stake": 116.4,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "YES",
+    "crowd_pct": 66.7,
+    "price_move": -20.8,
+    "divergence_score": 13.86,
+    "signal_strength": 1.5
   }
 ]
