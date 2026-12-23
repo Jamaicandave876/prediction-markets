@@ -84,9 +84,9 @@
     },
     "smart_money": {
       "target_hit": 273,
-      "stopped_out": 99,
+      "stopped_out": 100,
       "trailing_stop": 27,
-      "stale": 139,
+      "stale": 140,
       "resolved_loss": 3
     },
     "momentum": {
@@ -158,10 +158,10 @@
       "weak_signal": 2
     },
     "smart_money": {
-      "mid_prob_entry": 234,
-      "no_direction": 274,
-      "strong_signal": 442,
-      "fast_trade": 321,
+      "mid_prob_entry": 235,
+      "no_direction": 275,
+      "strong_signal": 443,
+      "fast_trade": 322,
       "low_prob_entry": 153,
       "yes_direction": 214,
       "high_prob_entry": 101,
@@ -1193,59 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "smart_money",
-      "market_id": "2StpE6hA9E",
-      "outcome": "small_win",
-      "pnl_pp": 4.1,
-      "exit_reason": "target_hit",
-      "duration_hours": 12.5,
-      "traits": [
-        "low_prob_entry",
-        "fast_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 29.1,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-27 15:57 UTC",
-      "lesson": "Smart $: small win via target_hit. PnL: +4.1pp in 13h."
-    },
-    {
-      "bot": "smart_money",
-      "market_id": "9qOhhOp5yO",
-      "outcome": "big_loss",
-      "pnl_pp": -4.7,
-      "exit_reason": "stale",
-      "duration_hours": 56.3,
-      "traits": [
-        "mid_prob_entry",
-        "yes_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 34.0,
-      "direction": "BUY YES",
-      "timestamp": "2026-11-28 00:56 UTC",
-      "lesson": "Smart $: Held too long with no resolution. Consider shorter max_days."
-    },
-    {
-      "bot": "smart_money",
-      "market_id": "ppgSEnpt89",
-      "outcome": "small_win",
-      "pnl_pp": 3.5,
-      "exit_reason": "target_hit",
-      "duration_hours": 9.0,
-      "traits": [
-        "high_prob_entry",
-        "fast_trade",
-        "yes_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 86.7,
-      "direction": "BUY YES",
-      "timestamp": "2026-11-28 00:56 UTC",
-      "lesson": "Smart $: small win via target_hit. PnL: +3.5pp in 9h."
-    },
     {
       "bot": "smart_money",
       "market_id": "IhNq9CZzpA",
@@ -2946,6 +2893,57 @@
       "direction": "BUY NO",
       "timestamp": "2026-12-23 00:57 UTC",
       "lesson": "Sentiment: small win via target_hit. PnL: +2.7pp in 6h."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "Qt85qyud0I",
+      "outcome": "small_loss",
+      "pnl_pp": 0.0,
+      "exit_reason": "stale",
+      "duration_hours": 56.5,
+      "traits": [
+        "mid_prob_entry",
+        "yes_direction"
+      ],
+      "entry_prob": 65.0,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-23 18:31 UTC",
+      "lesson": "Smart $: small loss via stale. PnL: +0.0pp in 57h."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "hqz6Asn5lA",
+      "outcome": "strong_win",
+      "pnl_pp": 14.0,
+      "exit_reason": "target_hit",
+      "duration_hours": 23.9,
+      "traits": [
+        "mid_prob_entry",
+        "fast_trade",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 36.8,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-23 18:31 UTC",
+      "lesson": "Smart $: Quick strong win \u2014 this signal pattern works well."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "btc45k2026",
+      "outcome": "big_loss",
+      "pnl_pp": -14.5,
+      "exit_reason": "stopped_out",
+      "duration_hours": 17.6,
+      "traits": [
+        "mid_prob_entry",
+        "fast_trade",
+        "yes_direction"
+      ],
+      "entry_prob": 69.4,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-23 18:31 UTC",
+      "lesson": "Smart $: big loss via stopped_out. PnL: -14.5pp in 18h."
     }
   ],
   "regime": "cautious",
@@ -3091,6 +3089,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-23 09:28 UTC",
-  "generation": 1439
+  "last_evolution": "2026-12-23 18:32 UTC",
+  "generation": 1440
 }
