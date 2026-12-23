@@ -1701,5 +1701,23 @@
     "breakout_move": 9.2,
     "breakout_strength": 2.8,
     "signal_strength": 0.9438208620042648
+  },
+  {
+    "market_id": "hqz6Asn5lA",
+    "question": "MERS case detected outside China before 2027",
+    "direction": "BUY NO",
+    "entry_prob": 26.2,
+    "entry_time": "2026-12-23 09:27 UTC",
+    "url": "https://manifold.markets/MachiNi/mers-case-detected-outside-china-be",
+    "stake": 158.2,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "baseline_range": 0.0,
+    "breakout_move": -6.9,
+    "breakout_strength": 6.9,
+    "signal_strength": 1.5
   }
 ]
