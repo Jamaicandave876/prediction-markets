@@ -6068,5 +6068,43 @@
     "divergence_score": 13.86,
     "signal_strength": 1.5,
     "peak_pnl": 2.6999999999999993
+  },
+  {
+    "market_id": "55cy2UpdAN",
+    "question": "Will Ron DeSantis officially announce a 2028 presidential run before EOD March 31 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 26.5,
+    "entry_time": "2026-12-23 18:31 UTC",
+    "url": "https://manifold.markets/Jack1/will-ron-desantis-officially-announ",
+    "stake": 158.6,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "YES",
+    "crowd_pct": 68.4,
+    "price_move": -23.5,
+    "divergence_score": 16.05,
+    "signal_strength": 1.5
+  },
+  {
+    "market_id": "btc45k2026",
+    "question": "Will Bitcoin end 2026 above $45,000?",
+    "direction": "BUY NO",
+    "entry_prob": 54.9,
+    "entry_time": "2026-12-23 18:31 UTC",
+    "url": "https://manifold.markets/JaimeM/will-bitcoin-end-2026-above-45000",
+    "stake": 69.9,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "YES",
+    "crowd_pct": 75.0,
+    "price_move": -8.2,
+    "divergence_score": 6.15,
+    "signal_strength": 1.23
   }
 ]

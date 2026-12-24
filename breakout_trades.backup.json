@@ -1718,6 +1718,7 @@
     "baseline_range": 0.0,
     "breakout_move": -6.9,
     "breakout_strength": 6.9,
-    "signal_strength": 1.5
+    "signal_strength": 1.5,
+    "peak_pnl": 3.3999999999999986
   }
 ]
