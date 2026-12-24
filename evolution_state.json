@@ -86,7 +86,7 @@
       "target_hit": 273,
       "stopped_out": 100,
       "trailing_stop": 27,
-      "stale": 141,
+      "stale": 142,
       "resolved_loss": 3
     },
     "momentum": {
@@ -1193,24 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "momentum",
-      "market_id": "ycgZ2SnZCQ",
-      "outcome": "small_loss",
-      "pnl_pp": -1.6,
-      "exit_reason": "stale",
-      "duration_hours": 342.8,
-      "traits": [
-        "low_prob_entry",
-        "slow_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 29.5,
-      "direction": "BUY NO",
-      "timestamp": "2026-11-28 11:14 UTC",
-      "lesson": "Momentum: small loss via stale. PnL: -1.6pp in 343h."
-    },
     {
       "bot": "momentum",
       "market_id": "25yyEtIPRO",
@@ -2943,6 +2925,23 @@
       "direction": "BUY NO",
       "timestamp": "2026-12-24 01:03 UTC",
       "lesson": "Smart $: small loss via stale. PnL: -0.8pp in 52h."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "sdS0cQEgSC",
+      "outcome": "small_loss",
+      "pnl_pp": -1.1,
+      "exit_reason": "stale",
+      "duration_hours": 55.2,
+      "traits": [
+        "high_prob_entry",
+        "no_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 77.0,
+      "direction": "BUY NO",
+      "timestamp": "2026-12-24 09:44 UTC",
+      "lesson": "Smart $: small loss via stale. PnL: -1.1pp in 55h."
     }
   ],
   "regime": "cautious",
@@ -3075,7 +3074,7 @@
     "breakout": 0.65,
     "calibration": 0.1,
     "reversal": 0.2,
-    "smart_money": 0.57,
+    "smart_money": 0.48,
     "time_decay": 0.23,
     "sentiment": 0.25,
     "accumulation": 0.1,
@@ -3088,6 +3087,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-24 01:05 UTC",
-  "generation": 1441
+  "last_evolution": "2026-12-24 09:45 UTC",
+  "generation": 1442
 }
