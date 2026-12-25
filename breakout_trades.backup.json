@@ -1710,15 +1710,15 @@
     "entry_time": "2026-12-23 09:27 UTC",
     "url": "https://manifold.markets/MachiNi/mers-case-detected-outside-china-be",
     "stake": 158.2,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 20.0,
+    "exit_time": "2026-12-25 01:01 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 6.2,
     "baseline_range": 0.0,
     "breakout_move": -6.9,
     "breakout_strength": 6.9,
     "signal_strength": 1.5,
-    "peak_pnl": 4.5
+    "peak_pnl": 6.199999999999999
   }
 ]
