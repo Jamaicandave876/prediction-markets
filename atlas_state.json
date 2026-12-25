@@ -99,12 +99,12 @@
       "grade": "F"
     },
     "breakout": {
-      "score": 72.3,
+      "score": 70.1,
       "win_rate": 70.0,
-      "avg_pnl": 5.2,
-      "total_pnl": 317.7,
-      "closed": 91,
-      "open": 1,
+      "avg_pnl": 4.0,
+      "total_pnl": 323.9,
+      "closed": 92,
+      "open": 0,
       "grade": "B"
     },
     "weather_temperature": {
@@ -154,12 +154,12 @@
     "close_gravity": 1,
     "fresh_sniper": 1,
     "stability": 2,
-    "breakout": 1,
+    "breakout": 0,
     "weather_temperature": 0,
     "weather_precipitation": 0,
     "weather_storm": 0,
     "weather_divergence": 0
   },
   "regime": "adverse",
-  "last_report": "2026-12-24 01:04 UTC"
+  "last_report": "2026-12-25 01:01 UTC"
 }
