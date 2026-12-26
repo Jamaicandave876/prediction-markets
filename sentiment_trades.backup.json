@@ -6106,5 +6106,24 @@
     "price_move": -8.2,
     "divergence_score": 6.15,
     "signal_strength": 1.23
+  },
+  {
+    "market_id": "IutQ59t6hU",
+    "question": "All Milennium Prize problems solved before 2028?",
+    "direction": "BUY YES",
+    "entry_prob": 66.8,
+    "entry_time": "2026-12-25 18:11 UTC",
+    "url": "https://manifold.markets/Ratrater4/all-milennium-prize-problems-solved",
+    "stake": 140.2,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "NO",
+    "crowd_pct": 60.0,
+    "price_move": 16.7,
+    "divergence_score": 10.0,
+    "signal_strength": 1.5
   }
 ]
