@@ -3659,5 +3659,20 @@
     "exit_reason": "target_hit",
     "pnl_pp": 2.6,
     "peak_pnl": 2.6000000000000014
+  },
+  {
+    "market_id": "Lqds5p6PtR",
+    "question": "Will AI produce Nobel-caliber science in 2027?",
+    "direction": "BUY YES",
+    "entry_prob": 75.9,
+    "entry_time": "2026-12-26 17:12 UTC",
+    "drift_score": 29.33,
+    "url": "https://manifold.markets/dreev/will-ai-produce-nobelcaliber-scienc",
+    "stake": 77.1,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
   }
 ]
