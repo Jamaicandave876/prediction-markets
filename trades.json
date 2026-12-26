@@ -3528,11 +3528,11 @@
     "drift_score": -31.4,
     "url": "https://manifold.markets/BlackCrusade/is-manifold-dead",
     "stake": 53.5,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 23.9,
+    "exit_time": "2026-12-26 09:18 UTC",
+    "exit_reason": "stale",
+    "pnl_pp": 8.0,
     "peak_pnl": 9.5
   },
   {
@@ -3544,11 +3544,11 @@
     "drift_score": -51.51,
     "url": "https://manifold.markets/Plant/will-trump-attempt-to-fire-kevin-wa",
     "stake": 53.5,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 24.2,
+    "exit_time": "2026-12-26 09:18 UTC",
+    "exit_reason": "stale",
+    "pnl_pp": 0.0
   },
   {
     "market_id": "2UQuOEIluZ",
