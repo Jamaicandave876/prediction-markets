@@ -18,13 +18,13 @@
   "pause_start": {},
   "bot_scores": {
     "momentum": {
-      "score": 67.7,
-      "win_rate": 70.0,
-      "avg_pnl": 2.9,
-      "total_pnl": 615.3,
-      "closed": 231,
-      "open": 5,
-      "grade": "B"
+      "score": 58.2,
+      "win_rate": 60.0,
+      "avg_pnl": 1.1,
+      "total_pnl": 605.0,
+      "closed": 232,
+      "open": 4,
+      "grade": "C"
     },
     "fade": {
       "score": 69.9,
@@ -145,7 +145,7 @@
     }
   },
   "consecutive_losses": {
-    "momentum": 0,
+    "momentum": 1,
     "fade": 0,
     "mean_reversion": 5,
     "volume_surge": 2,

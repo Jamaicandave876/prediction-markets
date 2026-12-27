@@ -91,7 +91,7 @@
     },
     "momentum": {
       "trailing_stop": 11,
-      "reversal": 54,
+      "reversal": 55,
       "target_hit": 56,
       "stale": 56,
       "resolved_loss": 3
@@ -1193,22 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "breakout",
-      "market_id": "U8NqyNUunA",
-      "outcome": "strong_win",
-      "pnl_pp": 8.9,
-      "exit_reason": "stale",
-      "duration_hours": 60.6,
-      "traits": [
-        "mid_prob_entry",
-        "yes_direction"
-      ],
-      "entry_prob": 58.4,
-      "direction": "BUY YES",
-      "timestamp": "2026-12-03 01:25 UTC",
-      "lesson": "Breakout: strong win via stale. PnL: +8.9pp in 61h."
-    },
     {
       "bot": "smart_money",
       "market_id": "N9nAyE6huQ",
@@ -2938,6 +2922,24 @@
       "direction": "BUY YES",
       "timestamp": "2026-12-27 03:48 UTC",
       "lesson": "Sentiment: big loss via stopped_out. PnL: -10.6pp in 34h."
+    },
+    {
+      "bot": "momentum",
+      "market_id": "Lqds5p6PtR",
+      "outcome": "big_loss",
+      "pnl_pp": -10.3,
+      "exit_reason": "reversal",
+      "duration_hours": 19.3,
+      "traits": [
+        "high_prob_entry",
+        "fast_trade",
+        "yes_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 75.9,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-27 12:28 UTC",
+      "lesson": "Momentum: big loss via reversal. PnL: -10.3pp in 19h."
     }
   ],
   "regime": "cautious",
@@ -3058,7 +3060,7 @@
     }
   ],
   "bot_confidence": {
-    "momentum": 0.61,
+    "momentum": 0.56,
     "fade": 0.69,
     "mean_reversion": 0.1,
     "volume_surge": 0.2,
@@ -3083,6 +3085,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-27 03:48 UTC",
-  "generation": 1451
+  "last_evolution": "2026-12-27 12:29 UTC",
+  "generation": 1452
 }
