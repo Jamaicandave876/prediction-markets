@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-27 12:29 UTC",
+  "timestamp": "2026-12-27 19:22 UTC",
   "regime": "adverse",
-  "pnl_7d": 35.4,
-  "total_open": 4,
+  "pnl_7d": 6.5,
+  "total_open": 7,
   "total_closed": 458,
   "total_pnl": 1358.8,
   "bots": [
@@ -37,7 +37,7 @@
       "score": 58.2,
       "win_rate": 60.0,
       "total_pnl": 605.0,
-      "open": 4,
+      "open": 7,
       "closed": 232,
       "paused": false,
       "consecutive_losses": 1
