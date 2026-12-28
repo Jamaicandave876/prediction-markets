@@ -6164,7 +6164,7 @@
     "price_move": -11.0,
     "divergence_score": 8.77,
     "signal_strength": 1.5,
-    "peak_pnl": 14.699999999999996
+    "peak_pnl": 15.599999999999994
   },
   {
     "market_id": "IutQ59t6hU",
@@ -6184,5 +6184,24 @@
     "price_move": -12.8,
     "divergence_score": 8.29,
     "signal_strength": 1.5
+  },
+  {
+    "market_id": "60Rls06yPO",
+    "question": "Will ai progress further accelerate before February?",
+    "direction": "BUY NO",
+    "entry_prob": 52.5,
+    "entry_time": "2026-12-28 10:43 UTC",
+    "url": "https://manifold.markets/Bayesian/will-ai-progress-further-accelerate",
+    "stake": 38.5,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "YES",
+    "crowd_pct": 65.0,
+    "price_move": -6.9,
+    "divergence_score": 4.49,
+    "signal_strength": 0.9
   }
 ]
