@@ -3675,5 +3675,50 @@
     "exit_reason": "reversal",
     "pnl_pp": -10.3,
     "peak_pnl": 0.09999999999999432
+  },
+  {
+    "market_id": "P8Syd0sU0d",
+    "question": "Any of These Reality-Breaking AI Discoveries Before July 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 37.8,
+    "entry_time": "2026-12-27 19:21 UTC",
+    "drift_score": -24.2,
+    "url": "https://manifold.markets/JaundicedBaboon/any-of-these-realitybreaking-ai-dis",
+    "stake": 62.1,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
+  },
+  {
+    "market_id": "cgAIISpgR8",
+    "question": "Will anyone show me an AI-created game I deem as \"good\" by end 2029?",
+    "direction": "BUY YES",
+    "entry_prob": 26.6,
+    "entry_time": "2026-12-27 19:21 UTC",
+    "drift_score": 13.18,
+    "url": "https://manifold.markets/Stralor/will-anyone-show-me-an-aicreated-ga",
+    "stake": 62.1,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
+  },
+  {
+    "market_id": "QR5tP9zS5s",
+    "question": "Will Anthropic mkt cap be more than $10T by EOY 2027?",
+    "direction": "BUY NO",
+    "entry_prob": 15.6,
+    "entry_time": "2026-12-27 19:21 UTC",
+    "drift_score": -28.36,
+    "url": "https://manifold.markets/NeuralBets/will-anthropic-mkt-cap-be-more-than",
+    "stake": 62.1,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null
   }
 ]
