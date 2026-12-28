@@ -3689,7 +3689,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 11.599999999999998
   },
   {
     "market_id": "cgAIISpgR8",
@@ -3704,7 +3705,8 @@
     "exit_prob": null,
     "exit_time": null,
     "exit_reason": null,
-    "pnl_pp": null
+    "pnl_pp": null,
+    "peak_pnl": 21.9
   },
   {
     "market_id": "QR5tP9zS5s",
@@ -3715,10 +3717,11 @@
     "drift_score": -28.36,
     "url": "https://manifold.markets/NeuralBets/will-anthropic-mkt-cap-be-more-than",
     "stake": 62.1,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null
+    "status": "closed",
+    "exit_prob": 14.0,
+    "exit_time": "2026-12-28 00:27 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 1.6,
+    "peak_pnl": 1.5999999999999996
   }
 ]

@@ -6163,7 +6163,8 @@
     "crowd_pct": 80.0,
     "price_move": -11.0,
     "divergence_score": 8.77,
-    "signal_strength": 1.5
+    "signal_strength": 1.5,
+    "peak_pnl": 14.699999999999996
   },
   {
     "market_id": "IutQ59t6hU",
