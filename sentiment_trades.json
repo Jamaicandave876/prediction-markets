@@ -6222,5 +6222,24 @@
     "price_move": -22.8,
     "divergence_score": 17.11,
     "signal_strength": 1.5
+  },
+  {
+    "market_id": "P6NdIIt6uy",
+    "question": "Will it be credibly reported by July 1 that Gemini 4 Hydrogen or Carbon weights were taken in the December 2026 breach?",
+    "direction": "BUY NO",
+    "entry_prob": 27.0,
+    "entry_time": "2026-12-29 21:41 UTC",
+    "url": "https://manifold.markets/PhilipDowdell/will-it-be-credibly-reported-by-jul",
+    "stake": 155.5,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "YES",
+    "crowd_pct": 70.0,
+    "price_move": -12.1,
+    "divergence_score": 8.49,
+    "signal_strength": 1.5
   }
 ]
