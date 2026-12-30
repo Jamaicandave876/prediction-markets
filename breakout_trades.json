@@ -1720,5 +1720,23 @@
     "breakout_strength": 6.9,
     "signal_strength": 1.5,
     "peak_pnl": 6.199999999999999
+  },
+  {
+    "market_id": "LAQR06qPRc",
+    "question": "Will Donald Trump be impeached over his attack on Cuba within the next three months (by March 28, 2027)?",
+    "direction": "BUY NO",
+    "entry_prob": 14.5,
+    "entry_time": "2026-12-30 20:59 UTC",
+    "url": "https://manifold.markets/CommanderKeen/will-donald-trump-be-impeached-over",
+    "stake": 153.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "baseline_range": 3.2,
+    "breakout_move": -9.5,
+    "breakout_strength": 2.9,
+    "signal_strength": 0.9743574173123616
   }
 ]
