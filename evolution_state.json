@@ -158,12 +158,12 @@
       "weak_signal": 2
     },
     "smart_money": {
-      "mid_prob_entry": 236,
+      "mid_prob_entry": 237,
       "no_direction": 275,
-      "strong_signal": 444,
+      "strong_signal": 445,
       "fast_trade": 323,
       "low_prob_entry": 153,
-      "yes_direction": 215,
+      "yes_direction": 216,
       "high_prob_entry": 101,
       "slow_trade": 3
     },
@@ -1193,24 +1193,6 @@
     }
   ],
   "trade_autopsies": [
-    {
-      "bot": "momentum",
-      "market_id": "l9puyUs5AZ",
-      "outcome": "small_loss",
-      "pnl_pp": 0.0,
-      "exit_reason": "stale",
-      "duration_hours": 339.7,
-      "traits": [
-        "mid_prob_entry",
-        "slow_trade",
-        "no_direction",
-        "strong_signal"
-      ],
-      "entry_prob": 40.8,
-      "direction": "BUY NO",
-      "timestamp": "2026-12-05 22:13 UTC",
-      "lesson": "Momentum: small loss via stale. PnL: +0.0pp in 340h."
-    },
     {
       "bot": "momentum",
       "market_id": "pnQz29cZSp",
@@ -2939,6 +2921,23 @@
       "direction": "BUY NO",
       "timestamp": "2026-12-31 01:33 UTC",
       "lesson": "Breakout: small loss via target_hit. PnL: +0.0pp in 5h."
+    },
+    {
+      "bot": "smart_money",
+      "market_id": "cgAIISpgR8",
+      "outcome": "strong_win",
+      "pnl_pp": 5.7,
+      "exit_reason": "stale",
+      "duration_hours": 52.5,
+      "traits": [
+        "mid_prob_entry",
+        "yes_direction",
+        "strong_signal"
+      ],
+      "entry_prob": 65.6,
+      "direction": "BUY YES",
+      "timestamp": "2026-12-31 10:02 UTC",
+      "lesson": "Smart $: Strong signal \u2192 strong win. Keep trusting high-confidence entries."
     }
   ],
   "regime": "cautious",
@@ -3071,7 +3070,7 @@
     "breakout": 0.64,
     "calibration": 0.1,
     "reversal": 0.2,
-    "smart_money": 0.23,
+    "smart_money": 0.41,
     "time_decay": 0.23,
     "sentiment": 0.2,
     "accumulation": 0.1,
@@ -3084,6 +3083,6 @@
     "weather_storm": 0.5,
     "weather_divergence": 0.5
   },
-  "last_evolution": "2026-12-31 01:34 UTC",
-  "generation": 1463
+  "last_evolution": "2026-12-31 10:03 UTC",
+  "generation": 1464
 }
