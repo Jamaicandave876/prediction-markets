@@ -6260,5 +6260,24 @@
     "price_move": 14.2,
     "divergence_score": 9.25,
     "signal_strength": 1.5
+  },
+  {
+    "market_id": "Z8PsPzyLEl",
+    "question": "Will Anthropic's valuation crash?",
+    "direction": "BUY YES",
+    "entry_prob": 52.9,
+    "entry_time": "2026-12-30 20:59 UTC",
+    "url": "https://manifold.markets/Velaris/will-anthropics-valuation-crash",
+    "stake": 86.7,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "NO",
+    "crowd_pct": 72.2,
+    "price_move": 17.9,
+    "divergence_score": 12.94,
+    "signal_strength": 1.5
   }
 ]
