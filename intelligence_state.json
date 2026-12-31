@@ -1,5 +1,5 @@
 {
-  "last_report": "2026-12-30 13:31 UTC",
+  "last_report": "2026-12-31 19:23 UTC",
   "adjustments": [
     {
       "param": "MIN_DRIFT_SCORE",
@@ -1547,6 +1547,12 @@
       "param": "MIN_DRIFT_SCORE",
       "old": 4.6,
       "new": 4.9,
+      "reason": "System WR 30% < 40% \u2014 tighten signals"
+    },
+    {
+      "param": "MIN_DRIFT_SCORE",
+      "old": 4.9,
+      "new": 5.0,
       "reason": "System WR 30% < 40% \u2014 tighten signals"
     }
   ],
