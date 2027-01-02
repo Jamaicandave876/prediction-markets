@@ -14207,11 +14207,11 @@
     "entry_time": "2027-01-01 19:19 UTC",
     "url": "https://manifold.markets/Jack1/will-anthropic-reach-3t-market-cap",
     "stake": 154.6,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 52.8,
+    "exit_time": "2027-01-02 09:49 UTC",
+    "exit_reason": "stopped_out",
+    "pnl_pp": -21.9,
     "smart_user_bets": 6,
     "smart_user_mana": 1050,
     "price_impact": 31.4,
@@ -14264,16 +14264,17 @@
     "entry_time": "2027-01-02 01:47 UTC",
     "url": "https://manifold.markets/TimeTravelr/will-the-us-have-ground-troops-in-c",
     "stake": 154.6,
-    "status": "open",
-    "exit_prob": null,
-    "exit_time": null,
-    "exit_reason": null,
-    "pnl_pp": null,
+    "status": "closed",
+    "exit_prob": 12.9,
+    "exit_time": "2027-01-02 09:49 UTC",
+    "exit_reason": "target_hit",
+    "pnl_pp": 2.4,
     "smart_user_bets": 8,
     "smart_user_mana": 528,
     "price_impact": 26.3,
     "conviction_score": 44.51,
-    "signal_strength": 1.5
+    "signal_strength": 1.5,
+    "peak_pnl": 2.4000000000000004
   },
   {
     "market_id": "pttURN9UUy",
@@ -14292,6 +14293,7 @@
     "smart_user_mana": 850,
     "price_impact": 20.5,
     "conviction_score": 20.9,
-    "signal_strength": 1.5
+    "signal_strength": 1.5,
+    "peak_pnl": 4.600000000000001
   }
 ]
