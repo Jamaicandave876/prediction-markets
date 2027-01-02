@@ -6280,5 +6280,24 @@
     "divergence_score": 12.94,
     "signal_strength": 1.5,
     "peak_pnl": 10.800000000000004
+  },
+  {
+    "market_id": "yA9d2uZhE0",
+    "question": "Is the new Tesla Optimus video Real?",
+    "direction": "BUY YES",
+    "entry_prob": 74.1,
+    "entry_time": "2027-01-02 01:47 UTC",
+    "url": "https://manifold.markets/FreshFrier/is-the-new-tesla-optimus-video-real",
+    "stake": 154.6,
+    "status": "open",
+    "exit_prob": null,
+    "exit_time": null,
+    "exit_reason": null,
+    "pnl_pp": null,
+    "crowd_dir": "NO",
+    "crowd_pct": 66.7,
+    "price_move": 24.1,
+    "divergence_score": 16.08,
+    "signal_strength": 1.5
   }
 ]
